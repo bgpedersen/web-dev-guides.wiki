@@ -218,3 +218,5 @@ Opret sprogfiler, f.eks.: assets/i18n/da.json med følgende struktur:
   }
 }
 ```
+# Webpack Angular Translate - Automatic fetch translations and build translation.json file
+**[Repo](https://github.com/MichaReiser/webpack-angular-translate)**
