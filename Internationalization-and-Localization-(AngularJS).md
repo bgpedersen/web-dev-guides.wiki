@@ -1,59 +1,85 @@
 # Angular-Translate ( library )
 
-**Officiel dokumentaion over alle API'erne og guides:**  [[https://angular-translate.github.io/docs/#/guide|https://angular-translate.github.io/docs/#/guide]]
+**Officiel dokumentaion over alle API'erne og guides:** [guide](https://angular-translate.github.io/docs/#/guide)
 
-* Samme app til alle sprog (undgå at have en selvstændig app for hver sprog, som skal vedligeholdes, holdes i sync og releases)
-* Dynamisk sprogindlæsning (skift sprog kan ske i runtime/live uden refresh eller genindlæsning)
-* Oversættelser er JSON filer med ID'er og oversættelser.
-* JSON struktur nestes med namespaces, så det nemmere at holde styr på hvilken oversættelse tilhøre hvilket modul/view
-* Kan bruges i JS contekst (som service i controller), som til f.eks dynamisk generede variabler og popups. Hvis scope skal opdateres i runtime, skal det wrappes i change event.
-* Kan bruges i HTML på mange forskellige måder (filter, directive som content, attributes, interpolation scope, med variabler, sammen med tekst mm.)
+- Samme app til alle sprog (undgå at have en selvstændig app for hver sprog, som skal vedligeholdes, holdes i sync og releases)
+- Dynamisk sprogindlæsning (skift sprog kan ske i runtime/live uden refresh eller genindlæsning)
+- Oversættelser er JSON filer med ID'er og oversættelser.
+- JSON struktur nestes med namespaces, så det nemmere at holde styr på hvilken oversættelse tilhøre hvilket modul/view
+- Kan bruges i JS contekst (som service i controller), som til f.eks dynamisk generede variabler og popups. Hvis scope skal opdateres i runtime, skal det wrappes i change event.
+- Kan bruges i HTML på mange forskellige måder (filter, directive som content, attributes, interpolation scope, med variabler, sammen med tekst mm.)
 
 **Tips**
-* Da oversættelserne fungerer med JSON filer og ID'er, vil det være nemt at udvide med nye sprog og ændre i eksisterende tekster.
+
+- Da oversættelserne fungerer med JSON filer og ID'er, vil det være nemt at udvide med nye sprog og ændre i eksisterende tekster.
 
 **Vær opmærksom på følgende**
-* Default og fallback sprog er sat til dansk. Hvis en institution har ID 10120, 10126, 100127 vil sprog sættes til norsk (se app module under 'run'). Her kan ændres institutionID for at checke andet sprog.
-* Nye ID'er som tilføjes/ændres, skal manuelt tiløjes/ændres i alle JSON filerne
-* JSON ID'erne skal opdeles, så global er øverst, og herefter komponenterne i alfabetisk rækkefølge, med subkomponenter nestet (se en json language fil for eksempel).
-* Pluralization skal vi designe os ud af eller om nødvendigt lave oversættelser for flertal/ental og bruge ng-if.
-* Moment kan også skrifte sprog, og er sat til at følge translate logikken. Derfor skal vi bruge moment til alle datoer og tider. Hvis der bruges tid som scope samme sted man skifter sprog, skal translate change evented udløse en update af tids scopes. IBG Skærm bruger mange hardcoded dato og tids-navne, så her skal de udskiftes til at bruge moment.
+
+- Default og fallback sprog er sat til dansk. Hvis en institution har ID 10120, 10126, 100127 vil sprog sættes til norsk (se app module under 'run'). Her kan ændres institutionID for at checke andet sprog.
+- Nye ID'er som tilføjes/ændres, skal manuelt tiløjes/ændres i alle JSON filerne
+- JSON ID'erne skal opdeles, så global er øverst, og herefter komponenterne i alfabetisk rækkefølge, med subkomponenter nestet (se en json language fil for eksempel).
+- Pluralization skal vi designe os ud af eller om nødvendigt lave oversættelser for flertal/ental og bruge ng-if.
+- Moment kan også skrifte sprog, og er sat til at følge translate logikken. Derfor skal vi bruge moment til alle datoer og tider. Hvis der bruges tid som scope samme sted man skifter sprog, skal translate change evented udløse en update af tids scopes. IBG Skærm bruger mange hardcoded dato og tids-navne, så her skal de udskiftes til at bruge moment.
 
 **Eksempler for HTML anvendelse**
-```html
-<button ng-show="lang === 'da'" ng-click="changeLanguage('no')" translate="global.languageChooser"></button>
-<button ng-show="lang === 'no'" ng-click="changeLanguage('da')" translate="global.languageChooser"></button>
 
-// Best solution for simple translations, with no watch overhead
+```html
+<button
+  ng-show="lang === 'da'"
+  ng-click="changeLanguage('no')"
+  translate="global.languageChooser"
+></button>
+<button
+  ng-show="lang === 'no'"
+  ng-click="changeLanguage('da')"
+  translate="global.languageChooser"
+></button>
+
+<!-- Best solution for simple translations, with no watch overhead -->
 <p translate="profileentry.hello"></p>
 <p translate>profileentry.hello</p>
 
-// It is possible to use scope variables, but should be avoided because of watch overhead
+<!-- It is possible to use scope variables, but should be avoided because of watch overhead -->
 <p translate>{{languageToBeInterpolated}} test</p>
 <p translate="{{languageToBeInterpolated}}"></p>
 
-// It is possible to insert translations to Ionic components -->
-<ion-refresher pulling-text="{{'global.pullToRefresh' | translate }}" on-refresh="refreshProfileEntry()">
+<!-- It is possible to insert translations to Ionic components -->
+-->
+<ion-refresher
+  pulling-text="{{'global.pullToRefresh' | translate }}"
+  on-refresh="refreshProfileEntry()"
+>
+  <!-- To fix some styling targeting, it is useful to use the filter -->
+  <div class="logout-btn rounded">
+    <i class="fas fa-sign-out-alt"></i>
+    {{'profileentry.logout' | translate}}
+  </div>
 
-// To fix some styling targeting, it is useful to use the filter
-<div class="logout-btn rounded">
-  <i class="fas fa-sign-out-alt"></i>
-  {{'profileentry.logout' | translate}}
-</div>
-
-// Try to avoid below
-// It is possible to send variables to be inserted into the translation
-// In JSON: "greetingWithName": "Goddag med dig {{name}}",
-<p translate="profileentry.greetingWithName" translate-value-name="Thomas"></p>
-<p translate="profileentry.greetingWithName" translate-value-name="{{languageScopeVar}}"></p>
+  <!-- Try to avoid below
+It is possible to send variables to be inserted into the translation
+In JSON: "greetingWithName": "Goddag med dig {{name}}", -->
+  <p
+    translate="profileentry.greetingWithName"
+    translate-value-name="Thomas"
+  ></p>
+  <p
+    translate="profileentry.greetingWithName"
+    translate-value-name="{{languageScopeVar}}"
+  ></p
+></ion-refresher>
 ```
 
 **Eksempler for JS**
 
 Eksempel for normal oversættelse:
+
 ```javascript
 $translate('global.signedUp').then(function(translation) {
-   Flash.create('success', '<div class="flash-icon img-circle"><i class="ibg ibg-confirm"></i></div> ' + translation);
+  Flash.create(
+    'success',
+    '<div class="flash-icon img-circle"><i class="ibg ibg-confirm"></i></div> ' +
+      translation
+  );
 });
 ```
 
@@ -85,70 +111,74 @@ $translate(['activities.item.popupSignupTitle',
 npm i --save angular-translate
 ```
 
-* Da vores AngularJS projekter bruger gulp, skal filerne fra node_modules manuelt kopieres til projektet.
-* Kopier `angular-translate.min.js`  til lib/init folderen og `angular-translate-loader-static-files.min.js`  til lib/features.
-* Indsæt `pascalprecht.translate` i app.module.ts modules.
+- Da vores AngularJS projekter bruger gulp, skal filerne fra node_modules manuelt kopieres til projektet.
+- Kopier `angular-translate.min.js` til lib/init folderen og `angular-translate-loader-static-files.min.js` til lib/features.
+- Indsæt `pascalprecht.translate` i app.module.ts modules.
 
 Insæt følgende i app.module.ts i angular.module('ibg').config:
 
 ```javascript
- // **Angular-translate
- // TODO Try use determinePrefferedLanguage to set language from config init. When login, make sure InstitutionID still defines to language.
-    $translateProvider
-      .useStaticFilesLoader({
-        prefix: 'assets/i18n/',
-        suffix: '.json'
-      })
-    // remove the warning from console log by putting the sanitize strategy
-      .useSanitizeValueStrategy('sanitizeParameters')
-      .fallbackLanguage('da')
-      .preferredLanguage('da')
-    // .registerAvailableLanguageKeys(['da', 'no'], {
-    //   'da_*': 'da',
-    //   'no_*': 'no'
-    // })
-    // .uniformLanguageTag('bcp47') // enable BCP-47, must be before determinePreferredLanguage!
-    // .determinePreferredLanguage();
-    // **Angular-translate
+// **Angular-translate
+// TODO Try use determinePrefferedLanguage to set language from config init. When login, make sure InstitutionID still defines to language.
+$translateProvider
+  .useStaticFilesLoader({
+    prefix: 'assets/i18n/',
+    suffix: '.json'
+  })
+  // remove the warning from console log by putting the sanitize strategy
+  .useSanitizeValueStrategy('sanitizeParameters')
+  .fallbackLanguage('da')
+  .preferredLanguage('da');
+// .registerAvailableLanguageKeys(['da', 'no'], {
+//   'da_*': 'da',
+//   'no_*': 'no'
+// })
+// .uniformLanguageTag('bcp47') // enable BCP-47, must be before determinePreferredLanguage!
+// .determinePreferredLanguage();
+// **Angular-translate
 ```
 
 Indsæt følgende i app.module.ts i angular.module('ibg').run:
 
 ```javascript
 // **Angular-translate
-    // Set language based on institutionID
-    // TODO: Use the automatic?
-    var institutionId = authentication.getStorage('institution');
-    $log.debug('app.module run: institutionId:', institutionId);
-    var key = 'da';
-    if (institutionId == 10120 || institutionId == 10126 || institutionId == 10127) {
-      key = 'no';
-    }
-    $rootScope.lang = key;
-    $translate.use(key);
-    // Update momentjs locale (if language is changed and time scope needs to be live updated, then translate event needs to be listened for)
-    moment.locale(key);
-    $log.debug('app.module run: $rootScope.lang:', $rootScope.lang);
-    // **Angular-translate
+// Set language based on institutionID
+// TODO: Use the automatic?
+var institutionId = authentication.getStorage('institution');
+$log.debug('app.module run: institutionId:', institutionId);
+var key = 'da';
+if (
+  institutionId == 10120 ||
+  institutionId == 10126 ||
+  institutionId == 10127
+) {
+  key = 'no';
+}
+$rootScope.lang = key;
+$translate.use(key);
+// Update momentjs locale (if language is changed and time scope needs to be live updated, then translate event needs to be listened for)
+moment.locale(key);
+$log.debug('app.module run: $rootScope.lang:', $rootScope.lang);
+// **Angular-translate
 ```
 
 Indsæt følgende i mainController.js:
 
 ```javascript
 // **Angular-translate
-    $scope.changeLanguage = function(key) {
-      $log.debug('mainController: changeLanguage: key: ', key);
-      $rootScope.lang = key;
-      $translate.use(key);
-      // Update momentjs locale (if language is changed and time scope needs to be live updated, then translate event needs to be listened for)
-      moment.locale(key);
-    };
+$scope.changeLanguage = function(key) {
+  $log.debug('mainController: changeLanguage: key: ', key);
+  $rootScope.lang = key;
+  $translate.use(key);
+  // Update momentjs locale (if language is changed and time scope needs to be live updated, then translate event needs to be listened for)
+  moment.locale(key);
+};
 // **Angular-translate
 ```
 
 Opret sprogfiler, f.eks.: assets/i18n/da.json med følgende struktur:
 
-```javascript
+```json
 {
   "global": {
     "languageChooser": "norsk",
@@ -188,4 +218,3 @@ Opret sprogfiler, f.eks.: assets/i18n/da.json med følgende struktur:
   }
 }
 ```
-
