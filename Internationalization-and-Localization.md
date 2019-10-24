@@ -16,67 +16,67 @@
   * Indsæt translate attribute med **translate**
   * Indsæt **modul** #**page** #**name** som indhold
 
+```html
+<ion-label i18n="Latest entities@@home#home#latestEntities"
+translate="home#home#latestEntities">
+</ion-label>
 
-`<ion-label i18n="Latest entities@@home#home#latestEntities"`
-  `translate="home#home#latestEntities">`
-`</ion-label>`
+​​​​​​<ion-label position="stacked"
+ text-wrap
+ i18n="Enter your email here to recieve an activation link@@login#forgotPassword#enterEmailText"
+ translate="login#forgotPassword#enterEmailText">
+</ion-label>
+```
 
-`​​​​​​<ion-label position="stacked"`
-  `text-wrap`
-  `i18n="Enter your email here to recieve an activation link@@login#forgotPassword#enterEmailText"`
-  `translate="login#forgotPassword#enterEmailText">`
-`</ion-label>`
+## Teknisk fremgang HTML attributes (placeholder, text etc.)
 
+  * Indsæt i18n-**attribute**  på html element med syntax: "**tekstpåengelsk**@@**modul**#**page**#**name**". Det som kommer efter @@ er ID.
+  * Indsæt translate attribute [attr.**attribute**]="'**modul**#**page**#**name**' | translate"
+  * Indsæt **attribute**="**modul**#**page**#**name**"
 
-==== Teknisk fremgang HTML attributes (placeholder, text etc.) ====
-
-  * Indsæt i18n-**//attribute //**  på html element med syntax: "//**tekstpåengelsk**//  @@//**modul**//  #//**page**//  #//**name**//  ". Det som kommer efter @@ er ID.
-  * Indsæt translate attribute [attr.//**attribute**//  ]="'//**modul**//  #//**page**//  #//**name**//  ' | translate"
-  * Indsæt **//attribute//**  ="//**modul**//  #//**page**//  #//**name**//  "
-<code>
+```html
 <ion-back-button i18n-text="Back@@global#back"
   [attr.text]="'global#back' | translate"
   text="global#back"
   defaultHref="login/login">
 </ion-back-button>
-</code>
+```
 
-Som man kan se på eksemplet ovenfor, bruger jeg syntaxen global#**name **for ofte brugte oversættelser.
+Som man kan se på eksemplet ovenfor, bruger jeg syntaxen global#**name** for ofte brugte oversættelser.
 
-==== Teknisk fremgang COMPONENTS (modals, etc. genereret uden for HTML) ====
+## Teknisk fremgang COMPONENTS (modals, etc. genereret uden for HTML)
 
   * Outside Template-oversættelser, sker med vores egen 'custom-translations.json' fil. Den hentes af languageService med funktionen translateCustom som tager en '**key**'. Funktionen aflæser selv det nuværende valgte sprog. Man kan åbne src/i18n/custom-translations for at se og tilføje oversættelser. Eksempel:
 
-<code level1>
+```javascript
 const trans_chooseResident = await this.languageService.translateCustom('chooseResident');
-</code>
+```
 
-==== Extract i18n og generer XLF-filer ====
+## Extract i18n og generer XLF-filer
 
 Kør package.json script m. xliffmerge som genererer og merger alle sprogfilerne til xlf i src/i18n directory:
 
-<code>
+```node
 npm run createxlf
-</code>
+```
 
 Filerne kan nu oversættes manuelt eller med et program såsom Poedit [[https://poedit.net/|https://poedit.net/]]
 
-==== Generer JSON language filer som app bruger i runtime til at indsætte oversættelserne ====
+## Generer JSON language filer som app bruger i runtime til at indsætte oversættelserne
 
 For at oversætte i runtime, bruger vi ngx-translate til at indhente json oversættelserne. Derfor skal vi generere JSON fra XLF. Kør command for hver sprog (kører package.json script som kører custom script som trækker xml data'en ud, og laver en json fil med den opbygning som ngx-translate bruger:
 
-<code>
+```node
 npm run xlftojson da
-</code>
+```
 
 **OBS: GIT global settings for Line Endings skal indstilles således at Windows checkout'er med LF line endings. Ellers tror Xliffmerge at oversættelsesfilerne er forskellige hvis Windows converterer LF til CRLF ved checkout.:**
 
 Se nuværende settings:
 
-<code>
+```node
 git config --global --edit
-
 git config --global core.autocrlf input
-</code>
+```
 
 Opsætning af TranslateModule er indsat i CoreModule. Der er desuden lavet en languageService til at håndtere languages og et shared component som kan indsættes til at vælge sprog med.
