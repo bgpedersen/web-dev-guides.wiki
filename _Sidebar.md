@@ -1,6 +1,8 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
-* [Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Angular)
+* GIT
+  * [Clean Branches bash script](https://github.com/bgpedersen/web-dev-guides/wiki/Clean-Branches-(Git))
+* Angular
   * [Architecture (Angular)](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture-(Angular))
   * [Internationalization and Localization](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization)
-* [AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS)
+* AngularJS
   * [Internationalization and Localization (AngularJS)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization-(AngularJS))
