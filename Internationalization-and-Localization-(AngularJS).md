@@ -1,6 +1,7 @@
 # Angular-Translate ( library )
 
 **Officiel dokumentaion over alle API'erne og guides:** [guide](https://angular-translate.github.io/docs/#/guide)
+[Web interface for comparing and translating 2 json files](http://mrhieu.github.io/ngTranslateEditor/#/)
 
 - Samme app til alle sprog (undgå at have en selvstændig app for hver sprog, som skal vedligeholdes, holdes i sync og releases)
 - Dynamisk sprogindlæsning (skift sprog kan ske i runtime/live uden refresh eller genindlæsning)
