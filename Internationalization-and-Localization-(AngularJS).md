@@ -83,6 +83,9 @@ $translate('global.signedUp').then(function(translation) {
       translation
   );
 });
+
+// using async/await
+const translation = await $translate('global.back');
 ```
 
 Eksempel for popup med flere oversættelser:
@@ -106,18 +109,19 @@ $translate(['activities.item.popupSignupTitle',
      scope: $scope
    });
 
+// using async/await
 const translation = await $translate(['global.delete', 'global.back']);
-      $confirm(
-        {
-          ok: translation['global.delete'],
-          cancel: translation['global.back'],
-          editItem: editItem
-        },
-        {
-          templateUrl: require('@/shared/templates/confirm-delete-category.html'),
-          size: 'custom'
-        }
-      )
+$confirm(
+ {
+   ok: translation['global.delete'],
+     cancel: translation['global.back'],
+     editItem: editItem
+   },
+   {
+     templateUrl: require('@/shared/templates/confirm-delete-category.html'),
+    size: 'custom'
+   }
+)
 ```
 
 ## Installation og opsætning af Angular-Translate
