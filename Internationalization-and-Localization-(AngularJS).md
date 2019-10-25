@@ -218,5 +218,11 @@ Opret sprogfiler, f.eks.: assets/i18n/da.json med følgende struktur:
   }
 }
 ```
-# Webpack Angular Translate - Automatic fetch translations and build translation.json file
-**[Repo](https://github.com/MichaReiser/webpack-angular-translate)**
+# Webpack Angular Translate - Automatic retrieve and build translation file using Webpack Angular Translate
+**[Webpack Angular Translate](https://github.com/MichaReiser/webpack-angular-translate)**
+It's seems like a good idea, but there are way too many hurdles and quirks.
+* The plugin doesn't work with generics/variables, so in order to get around this, you need to trick webpack into copy/write/ignore etc. the translation file to not go into loops, caching, deleting the translation file, but even then it 
+doesn't work as expected.
+* Dynamic ID keys needs to be registered in the JS file. This creates translations that may exists in many files.
+* Translation files are written as online dotted lines, unordered. This needs a parser if a human needs to work with it.
+* Default translations needs to only be declared once, or always the same everywhere.
