@@ -1,14 +1,15 @@
 # Angular-Translate ( library )
 
-**Officiel dokumentaion over alle API'erne og guides:** [guide](https://angular-translate.github.io/docs/#/guide)
-[Web interface for comparing and translating 2 json files](http://mrhieu.github.io/ngTranslateEditor/#/)
+* Officiel dokumentaion over alle API'erne og guides: [guide](https://angular-translate.github.io/docs/#/guide)
+* [Web interface for comparing and translating 2 json files](http://mrhieu.github.io/ngTranslateEditor/#/)
 
-- Samme app til alle sprog (undgå at have en selvstændig app for hver sprog, som skal vedligeholdes, holdes i sync og releases)
-- Dynamisk sprogindlæsning (skift sprog kan ske i runtime/live uden refresh eller genindlæsning)
-- Oversættelser er JSON filer med ID'er og oversættelser.
-- JSON struktur nestes med namespaces, så det nemmere at holde styr på hvilken oversættelse tilhøre hvilket modul/view
-- Kan bruges i JS contekst (som service i controller), som til f.eks dynamisk generede variabler og popups. Hvis scope skal opdateres i runtime, skal det wrappes i change event.
-- Kan bruges i HTML på mange forskellige måder (filter, directive som content, attributes, interpolation scope, med variabler, sammen med tekst mm.)
+**Oversigt**
+* Samme app til alle sprog (undgå at have en selvstændig app for hver sprog, som skal vedligeholdes, holdes i sync og releases)
+* Dynamisk sprogindlæsning (skift sprog kan ske i runtime/live uden refresh eller genindlæsning)
+* Oversættelser er JSON filer med ID'er og oversættelser.
+* JSON struktur nestes med namespaces, så det nemmere at holde styr på hvilken oversættelse tilhøre hvilket modul/view
+* Kan bruges i JS contekst (som service i controller), som til f.eks dynamisk generede variabler og popups. Hvis scope skal opdateres i runtime, skal det wrappes i change event.
+* Kan bruges i HTML på mange forskellige måder (filter, directive som content, attributes, interpolation scope, med variabler, sammen med tekst mm.)
 
 **Tips**
 
