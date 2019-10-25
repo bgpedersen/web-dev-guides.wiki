@@ -38,7 +38,7 @@
 ></button>
 
 <!-- Best solution for simple translations, with no watch overhead -->
-<p translate="profileentry.hello"></p>
+<span translate="global.delete"></span>
 <p translate>profileentry.hello</p>
 
 <!-- It is possible to use scope variables, but should be avoided because of watch overhead -->
