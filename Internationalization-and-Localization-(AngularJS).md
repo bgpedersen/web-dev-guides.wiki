@@ -45,6 +45,9 @@
 <p translate>{{languageToBeInterpolated}} test</p>
 <p translate="{{languageToBeInterpolated}}"></p>
 
+<!-- As attribute -->
+<input placeholder="{{'our_home.employees.placeholder_firstname' | translate }}" type="text" />
+
 <!-- It is possible to insert translations to Ionic components -->
 -->
 <ion-refresher
