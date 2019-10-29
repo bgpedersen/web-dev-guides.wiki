@@ -29,35 +29,35 @@
 <button
   ng-show="lang === 'da'"
   ng-click="changeLanguage('no')"
-  translate="global.languageChooser"
+  translate="TRANSLATION_ID"
 ></button>
 <button
   ng-show="lang === 'no'"
   ng-click="changeLanguage('da')"
-  translate="global.languageChooser"
+  translate="TRANSLATION_ID"
 ></button>
 
 <!-- Best solution for simple translations, with no watch overhead -->
-<span translate="global.delete"></span>
-<p translate>profileentry.hello</p>
+<ANY translate="TRANSLATION_ID"></ANY>
+<ANY translate>TRANSLATION_ID</ANY>
 
 <!-- It is possible to use scope variables, but should be avoided because of watch overhead -->
-<p translate>{{languageToBeInterpolated}} test</p>
-<p translate="{{languageToBeInterpolated}}"></p>
+<ANY translate>{{languageToBeInterpolated}} test</ANY>
+<ANY translate="{{languageToBeInterpolated}}"></ANY>
 
 <!-- As attribute -->
-<input placeholder="{{'our_home.employees.placeholder_firstname' | translate }}" type="text" />
+<input placeholder="{{'TRANSLATION_ID' | translate }}" />
 
 <!-- It is possible to insert translations to Ionic components -->
 -->
 <ion-refresher
-  pulling-text="{{'global.pullToRefresh' | translate }}"
+  pulling-text="{{'TRANSLATION_ID' | translate }}"
   on-refresh="refreshProfileEntry()"
 >
   <!-- To fix some styling targeting, it is useful to use the filter -->
   <div class="logout-btn rounded">
     <i class="fas fa-sign-out-alt"></i>
-    {{'profileentry.logout' | translate}}
+    {{'TRANSLATION_ID' | translate}}
   </div>
 
 <!-- Variable replacement -->
@@ -76,7 +76,7 @@
 Eksempel for normal oversættelse:
 
 ```javascript
-$translate('global.signedUp').then(function(translation) {
+$translate('TRANSLATION_ID').then(function(translation) {
   Flash.create(
     'success',
     '<div class="flash-icon img-circle"><i class="ibg ibg-confirm"></i></div> ' +
@@ -85,36 +85,35 @@ $translate('global.signedUp').then(function(translation) {
 });
 
 // using async/await
-const translation = await $translate('global.back');
+const translation = await $translate('TRANSLATION_ID');
 ```
 
 Eksempel for popup med flere oversættelser:
 
 ```javascript
-$translate(['activities.item.popupSignupTitle',
-  'activities.item.popupSignupSubTitle',
-  'global.cancel',
-  'global.signup'
+$translate(['TRANSLATION_ID1',
+  'TRANSLATION_ID2',
+  'TRANSLATION_ID3'
 ]).then(function(translation) {
-   var popupTitle = translation['activities.item.popupSignupTitle'];
-   var popupCancel = translation['global.cancel'];
-   var popupOk = translation['global.signup'];
+   var tTitle = translation['TRANSLATION_ID1'];
+   var tCancel = translation['TRANSLATION_ID2'];
+   var tOk = translation['TRANSLATION_ID3'];
    var confirmPopup = $ionicPopup.confirm({
-     title: popupTitle + ' <br> "' + $scope.item.title + '"?',
+     title: tTitle + ' <br> "' + $scope.item.title + '"?',
      subTitle: $scope.item.dateFullFormat,
      cssClass: 'popup-confirm',
      templateUrl: 'shared/templates/modalconfirm.html',
-     cancelText: popupCancel,
-     okText: popupOk,
+     cancelText: tCancel,
+     okText: tOk,
      scope: $scope
    });
 
 // using async/await
-const translation = await $translate(['global.delete', 'global.back']);
+const translation = await $translate(['TRANSLATION_ID1', 'TRANSLATION_ID2']);
 $confirm(
  {
-   ok: translation['global.delete'],
-     cancel: translation['global.back'],
+   ok: translation['TRANSLATION_ID1'],
+     cancel: translation['TRANSLATION_ID2'],
      editItem: editItem
    },
    {
