@@ -60,18 +60,15 @@
     {{'profileentry.logout' | translate}}
   </div>
 
-  <!-- Try to avoid below
-It is possible to send variables to be inserted into the translation
-In JSON: "greetingWithName": "Goddag med dig {{name}}", -->
-  <p
-    translate="profileentry.greetingWithName"
-    translate-value-name="Thomas"
-  ></p>
-  <p
-    translate="profileentry.greetingWithName"
-    translate-value-name="{{languageScopeVar}}"
-  ></p
-></ion-refresher>
+<!-- Variable replacement -->
+<ANY translate="TRANSLATION_ID"
+     translate-values='{ username: "PascalPrect"}'></ANY>
+
+<ANY translate="TRANSLATION_ID"
+     translate-values="{ username: someScopeObject.username }"></ANY>
+
+<ANY translate="TRANSLATION_ID"
+     translate-values="{{translationData}}"></ANY>
 ```
 
 **Eksempler for JS**
