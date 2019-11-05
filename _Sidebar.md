@@ -20,4 +20,4 @@ Angular
 AngularJS
 
 
-* [Internationalization i18n (AngularJS)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization-(AngularJS))
+* [Internationalization i18n (AngularJS)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
