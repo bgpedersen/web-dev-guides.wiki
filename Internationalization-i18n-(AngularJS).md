@@ -49,15 +49,17 @@
 <input placeholder="{{'TRANSLATION_ID' | translate }}" />
 
 <!-- As directive attribute -->
-uib-tooltip-html="'{{
+<ANY uib-tooltip-html="'{{
   'ourhome.notifications.notification_profile_info'
   | translate
-}}'"
+}}'">
+</ANY>
 
-uib-tooltip-html="'{{
+<ANY uib-tooltip-html="'{{
   'planner.amount_overdue_tasks'
   | translate:{amount:entity.overDueTasks.length} 
-}}'"
+}}'">
+</ANY>
 
 <!-- It is possible to insert translations to Ionic components -->
 -->
