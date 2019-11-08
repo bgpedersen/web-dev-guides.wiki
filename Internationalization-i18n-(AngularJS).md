@@ -84,6 +84,9 @@ $translate('TRANSLATION_ID').then(function(translation) {
   );
 });
 
+// view translated from js
+Flash.create('error', '<ANY translate="TRANSLATION_ID"></ANY>');
+
 // using async/await
 const translation = await $translate('TRANSLATION_ID');
 ```
