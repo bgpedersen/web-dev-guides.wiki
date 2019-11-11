@@ -106,7 +106,7 @@ const translation = await $translate('TRANSLATION_ID');
 
 Example of using variable translation key from within translation file:
 ```json
-"category_in_use_by": "Kategorien er i brug af {{ repeatItems }} <span class=\"lowercase\">{{ typePlural | translate }}</span>."
+"category_in_use_by": "Kategorien er i brug af {{ repeatItemsCount }} <span class=\"lowercase\">{{ typePlural | translate }}</span>."
 ```
 
 Eksempel for popup med flere oversættelser:
