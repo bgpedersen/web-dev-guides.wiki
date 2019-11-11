@@ -104,6 +104,11 @@ Flash.create('error', '<ANY translate="TRANSLATION_ID"></ANY>');
 const translation = await $translate('TRANSLATION_ID');
 ```
 
+Example of using variable translation key from within translation file:
+```json
+"category_in_use_by": "Kategorien er i brug af {{ repeatItems }} <span class=\"lowercase\">{{ typePlural | translate }}</span>."
+```
+
 Eksempel for popup med flere oversættelser:
 
 ```javascript
