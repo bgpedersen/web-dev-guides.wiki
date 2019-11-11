@@ -4,9 +4,10 @@ Make file 'check_debugger.sh' (bash script) file
 ```bash
 #!/bin/sh
 
-if git diff-index -p -M --cached HEAD | grep 'debugger' > /dev/null; then
+if grep -HiRE "debugger" ./app; then
   echo 'debug lines found in commit.  Aborting' >&2
   exit 1
+else echo 'No debugger found in code - continue'
 fi
 ```
 and use for example Husky to run before any commit in package.json
