@@ -67,21 +67,29 @@
   pulling-text="{{'TRANSLATION_ID' | translate }}"
   on-refresh="refreshProfileEntry()"
 >
-  <!-- To fix some styling targeting, it is useful to use the filter -->
-  <div class="logout-btn rounded">
+
+<!-- To fix some styling targeting, it is useful to use the filter -->
+<ANY class="logout-btn rounded">
     <i class="fas fa-sign-out-alt"></i>
     {{'TRANSLATION_ID' | translate}}
-  </div>
+</ANY>
 
 <!-- Variable replacement -->
 <ANY translate="TRANSLATION_ID"
-     translate-values='{ username: "PascalPrect"}'></ANY>
+     translate-values='{ username: "PascalPrect"}'>
+</ANY>
 
 <ANY translate="TRANSLATION_ID"
-     translate-values="{ username: someScopeObject.username }"></ANY>
+     translate-values="{ username: someScopeObject.username }">
+</ANY>
 
 <ANY translate="TRANSLATION_ID"
-     translate-values="{{translationData}}"></ANY>
+     translate-values="{{ someScopeObject }}">
+</ANY>
+
+<ANY translate="TRANSLATION_ID"
+     translate-value-title="{{ someScopeObject.title | translate }}">
+</ANY>
 ```
 
 **Eksempler for JS**
