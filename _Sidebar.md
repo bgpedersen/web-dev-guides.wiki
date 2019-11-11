@@ -1,9 +1,8 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
 
-GIT / Bash
+[Git / Bash](https://github.com/bgpedersen/web-dev-guides/wiki/Git---Bash)
 
-* Check if debugger; line forgot in files
 * [Clean Branches bash script](https://github.com/bgpedersen/web-dev-guides/wiki/Clean-Branches-(Git))
 * [Link: Setup VS Code as GIT editor](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git)
 * [Link: Windows: Setup SSH with Github](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
