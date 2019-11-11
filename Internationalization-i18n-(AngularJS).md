@@ -87,6 +87,7 @@
      translate-values="{{ someScopeObject }}">
 </ANY>
 
+<!-- IMPORTANT the value name can't be camelCase. So translate-value-titleName would not work. -->
 <ANY translate="TRANSLATION_ID"
      translate-value-title="{{ someScopeObject.title | translate }}">
 </ANY>
