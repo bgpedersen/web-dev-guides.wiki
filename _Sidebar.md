@@ -1,7 +1,7 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
 
-[Git & Bash](https://github.com/bgpedersen/web-dev-guides/wiki/Git---Bash)
+[Git & Bash](https://github.com/bgpedersen/web-dev-guides/wiki/Git-&-Bash)
 
 Angular
 
