@@ -2,12 +2,11 @@
 Make file 'check_debugger.sh' (bash script) file
 
 ```bash
-#!/bin/sh
+#!/usr/bin/env bash
 
-if grep -HiRE "debugger" ./app; then
+if grep -HiREn "debugger" ./app; then
   echo 'debug lines found in commit.  Aborting' >&2
   exit 1
-else echo 'No debugger found in code - continue'
 fi
 ```
 and use for example Husky to run before any commit in package.json
