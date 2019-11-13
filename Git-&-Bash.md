@@ -1,5 +1,5 @@
 # Bash script for checking if 'debugger;' line forgot in code, before commit
-Make file 'check_debugger.sh' (bash script) file
+Make file 'check_debugger.sh' (bash script) file in example .ops folder
 
 ```bash
 #!/usr/bin/env bash
@@ -9,7 +9,7 @@ if grep -HiREn "debugger" ./app; then
   exit 1
 fi
 ```
-and use for example Husky to run before any commit in package.json
+and use for example Husky to run pre-commit in package.json
 ```javascript
   "husky": {
     "hooks": {
