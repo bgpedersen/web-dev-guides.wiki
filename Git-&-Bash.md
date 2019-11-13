@@ -10,10 +10,10 @@ if grep -HiREn "debugger" ./app; then
 fi
 ```
 and use for example Husky to run before any commit in package.json
-```json
-"husky": {
+```javascript
+  "husky": {
     "hooks": {
-      "pre-commit": "sh check_debugger.sh",
+      "pre-commit": "bash ./.ops/check_debugger.sh",
       "pre-push": "npm run test && npm run \"pretty?\""
     }
   }
