@@ -1,4 +1,9 @@
-# Angular + Ionic 4
+# Angular translation using ngx-translate (json files - no xlf files etc.)
+[Tutorial](https://www.codeandweb.com/blog/2019/06/06/how-to-translate-your-angular8-app-with-ngx-translate)
+
+***
+
+# Angular i18n (Deprecated)
 
 ## Overordnet forklaring
 
