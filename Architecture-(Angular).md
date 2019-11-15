@@ -41,13 +41,13 @@
 - global.scss
 - index.html
 
-REFERENCES
-[choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
+**REFERENCES**
+- [choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
+- [Talk about architecture](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
+- [Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
 
-[Talk about architecture](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
+***
 
-[Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
----
 [Angular Folder Structure](https://www.tektutorialshub.com/angular/angular-folder-structure-best-practices/)
 - ├── src
 - │   ├── app
