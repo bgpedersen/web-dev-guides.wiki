@@ -7,7 +7,7 @@ Angular
 
 
 * [Architecture (Angular)](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture-(Angular))
-* [Internationalization and Localization](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization)
+* [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization)
 
 
 AngularJS
