@@ -1,16 +1,16 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
 
-[Git & Bash](https://github.com/bgpedersen/web-dev-guides/wiki/Git-&-Bash)
+[Git & Bash guides](https://github.com/bgpedersen/web-dev-guides/wiki/Git-&-Bash)
 
 Angular
 
 
-* [Architecture (Angular)](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture-(Angular))
-* [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-and-Localization)
+* [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture-(Angular))
+* [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 
 
 AngularJS
 
 
-* [Internationalization i18n (AngularJS)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
+* [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
