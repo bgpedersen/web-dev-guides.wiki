@@ -3,30 +3,29 @@
   - core
     - guards
     - interceptors
-    - sdk
-      - base-http
-      - http
-      - models
-      - sdk.module.ts
+    - models
     - services
-    - core.module.ts
-  - modules
+      - auth
+      - http
+      - storage
+    - core.module.ts [import only in root module (app.module), see below for code check]
+  - features
     - home
       - components
       - pages
       - home-routing.module.ts
       - home.module.ts
-    - login
+    - admin
       - components
       - pages
-      - login-routing.module.ts
-      - login.module.ts
+      - admin-routing.module.ts
+      - admin.module.ts
   - shared
-    - components
+    - components [footer, header etc.]
     - directives
     - pipes
     - validators
-    - shared.modules.ts
+    - shared.modules.ts [require CommonModule, FormsModule etc.]
   - app-routing.module.ts
   - app.component.html
   - app.module.ts
@@ -41,37 +40,23 @@
 - global.scss
 - index.html
 
+
+```typescript
+// Only import in root module
+@NgModule({})
+export class CoreModule { 
+ 
+  constructor(@Optional() @SkipSelf() core:CoreModule ){
+    if (core) {
+        throw new Error("You should import core module only in the root module")
+    }
+  }
+}
+```
+
 **REFERENCES**
 - [choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
 - [Talk about architecture](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
 - [Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
-
-***
-
-[Angular Folder Structure](https://www.tektutorialshub.com/angular/angular-folder-structure-best-practices/)
-- ├── src
-- │   ├── app
-- │   │   ├── admin 
-- │   │   │   ├── components
-- │   │   │   │   ├── shared.component.ts
-- │   │   │   ├── directives
-- │   │   │   │   ├── first.directive.ts
-- │   │   │   │   ├── another.directive.ts
-- │   │   │   ├── pages
-- │   │   │   │   ├── dashboard
-- │   │   │   │   │   ├── dashboard.component.ts
-- │   │   │   │   ├── rights
-- │   │   │   │   │   ├── rights.component.ts
-- │   │   │   │   ├── user
-- │   │   │   │   │   ├── user.component.ts
-- │   │   │   │   ├── admin.component.ts
-- │   │   │   │   ├── admin.component.html
-- │   │   │   │   ├── admin.component.css
-- │   │   │   │   ├── index.ts
-- │   │   │   ├── pipes
-- │   │   │   │   ├── first.pipe.ts
-- │   │   │   │   ├── another.pipe.ts
-- │   │   │   ├── admin.module.ts
-- │   │   │   ├── admin.routing.module.ts
-- │   │   │   ├── index.ts 
+- [Angular Folder Structure](https://www.tektutorialshub.com/angular/angular-folder-structure-best-practices/)
 
