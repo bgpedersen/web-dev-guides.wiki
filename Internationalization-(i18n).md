@@ -1,9 +1,9 @@
-# Angular translation using ngx-translate (json files - no xlf files etc.)
+# Angular translation using ngx-translate (json files)
 [Tutorial](https://www.codeandweb.com/blog/2019/06/06/how-to-translate-your-angular8-app-with-ngx-translate)
 
 ***
-
-# Angular i18n (Deprecated)
+(Don't use below - its' a mix of angulars i18n module and ngx-translate, which is overly complex)
+# Angular i18n module + ngx-translate (Deprecated)
 
 ## Overordnet forklaring
 
