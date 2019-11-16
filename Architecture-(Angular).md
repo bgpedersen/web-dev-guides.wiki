@@ -13,8 +13,8 @@
       - pages [routed components, get data from services, send to components via attributes]
       - services [if only used in this feature]
       - models [if only used in this feature]
-      - home-routing.module.ts
-      - home.module.ts
+      - heroes-routing.module.ts
+      - heroes.module.ts
   - shared
     - components [footer, header, calendar, dropdowns etc.]
     - directives
