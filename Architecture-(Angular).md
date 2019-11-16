@@ -30,22 +30,8 @@
   - icon
   - images
 
-```typescript
-// Only import in root module
-@NgModule({})
-export class CoreModule { 
- 
-  constructor(@Optional() @SkipSelf() core:CoreModule ){
-    if (core) {
-        throw new Error("You should import core module only in the root module")
-    }
-  }
-}
-```
 
 **REFERENCES**
-- [choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
-- [Talk about architecture](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
+[Planning the Architecture of your Angular App, feb. 2019](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
 - [Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
-- [Angular Folder Structure](https://www.tektutorialshub.com/angular/angular-folder-structure-best-practices/)
 
