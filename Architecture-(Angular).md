@@ -3,11 +3,10 @@
     - guards
     - interceptors
     - models
-    - services
+    - services [self-provide in root, hence no need for a CoreModule]
       - auth
       - http
       - storage
-    - core.module.ts [import only in root module (app.module), see below for code check]
   - features
     - heroes
       - components [pure presentation components, get data from page attributes]
