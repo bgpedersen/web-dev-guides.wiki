@@ -1,4 +1,3 @@
-# Work in progress..
 - app
   - core
     - guards
@@ -10,18 +9,15 @@
       - storage
     - core.module.ts [import only in root module (app.module), see below for code check]
   - features
-    - home
-      - components
-      - pages
+    - heroes
+      - components [pure presentation components, get data from page attributes]
+      - pages [routed components, get data from services, send to components via attributes]
+      - services [if only used in this feature]
+      - models [if only used in this feature]
       - home-routing.module.ts
       - home.module.ts
-    - admin
-      - components
-      - pages
-      - admin-routing.module.ts
-      - admin.module.ts
   - shared
-    - components [footer, header etc.]
+    - components [footer, header, calendar, dropdowns etc.]
     - directives
     - pipes
     - validators
@@ -34,12 +30,6 @@
   - i18n
   - icon
   - images
-- environments
-- theme
-- \_variables.scss
-- global.scss
-- index.html
-
 
 ```typescript
 // Only import in root module
