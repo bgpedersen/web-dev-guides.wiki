@@ -32,6 +32,6 @@
 
 
 **REFERENCES**
-[Planning the Architecture of your Angular App, feb. 2019](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
+- [Planning the Architecture of your Angular App, feb. 2019](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
 - [Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
 
