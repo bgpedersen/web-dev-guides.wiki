@@ -3,6 +3,15 @@
 - [Tutorial 1](https://www.codeandweb.com/blog/2019/06/06/how-to-translate-your-angular8-app-with-ngx-translate)
 - [Tutorial 2](https://ionicframework.com/docs/v3/developer-resources/ng2-translate/)
 
+JSON translation file example da.json:
+```json
+{
+  "login": {
+    "email": "This is your email {{email}}"
+  }
+}
+```
+
 HTML examples
 ```html
 <!-- As content key -->
@@ -11,7 +20,7 @@ HTML examples
 </ANY>
 
 <!-- As content key with params -->
-<ANY translate [translateParams]="{value: 'world'}">
+<ANY translate [translateParams]="{email: 'world'}">
   login.email
 </ANY>
 
