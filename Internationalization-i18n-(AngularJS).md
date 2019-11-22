@@ -3,7 +3,7 @@
 * [Angular Translate](https://angular-translate.github.io/docs/#/guide)
 * [Web interface for comparing and translating 2 json files](http://mrhieu.github.io/ngTranslateEditor/#/)
 
-** HTML examples**
+**HTML examples**
 
 ```html
 <!-- Best solution for simple translations, with no watch overhead -->
