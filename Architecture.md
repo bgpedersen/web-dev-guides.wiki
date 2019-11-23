@@ -36,6 +36,9 @@
   - i18n
   - icon
   - images
+
+...
+
 angular.json (set styles to "src/styles/main.scss" and stylePreprocessorOptions to "includePaths": ["src/styles"] so you can @import starting from styles dir.) 
 
 
