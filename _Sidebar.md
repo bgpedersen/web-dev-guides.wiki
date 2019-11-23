@@ -6,7 +6,7 @@
 Angular
 
 
-* [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture-(Angular))
+* [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture(Angular))
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 
 
