@@ -1,4 +1,6 @@
-# Bash script for checking if 'debugger;' line forgot in code, before commit
+# Forgot 'debugger;' line?
+Bash script for checking if 'debugger;' line forgot in code, before commit.
+
 Make file 'check_debugger.sh' (bash script) file in example .ops folder
 
 ```bash
@@ -19,7 +21,8 @@ and use for example Husky to run pre-commit in package.json
   }
 ```
 
-# Bash script for using together with Git to clean already merged branches
+# Auto clean deleted branches
+Bash script for using together with Git to clean already merged branches.
 
 Use CLI/terminal and go into user dir using
 `cd`
@@ -46,7 +49,7 @@ fi
 ```
 save pressing `ctrl + D`
 
-# Setup VS Code as GIT editor
+# VS Code as GIT editor
 * [Setup VS Code as GIT editor](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git)
 
 # Windows: Setup SSH with Github
@@ -54,3 +57,6 @@ save pressing `ctrl + D`
 
 # GitHub Markdown Cheatsheet
 * [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+# Mirror GitHub repository
+* [Mirror GitHub Repo](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository)
