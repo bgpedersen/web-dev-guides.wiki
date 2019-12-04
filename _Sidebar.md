@@ -9,6 +9,7 @@ Angular
 
 * [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
+* [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
 
 
 AngularJS
