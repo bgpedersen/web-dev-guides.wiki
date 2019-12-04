@@ -1,6 +1,5 @@
-# SASS guides
-## Architect and file structure
+# Architect and file structure
 [Structuring your sass projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
 
-## Media queries - Dynamical
+# Media queries - Dynamical
 [Writing media-queries with sass mixins](https://itnext.io/writing-media-queries-with-sass-mixins-3ea591ea3ea4)
