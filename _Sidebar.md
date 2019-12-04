@@ -1,5 +1,6 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
+[Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
 [Git & Bash guides](https://github.com/bgpedersen/web-dev-guides/wiki/Git-&-Bash)
 
 [SASS Guides](https://github.com/bgpedersen/web-dev-guides/wiki/SASS-guides)
