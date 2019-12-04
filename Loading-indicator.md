@@ -1,5 +1,4 @@
-# Loading indicator examples
-## Using the AsyncPipe
+# Using the AsyncPipe
 Template driving and thus removing the subscribe handling.
 ```typescript
 export class UserComponent implements OnInit  {
