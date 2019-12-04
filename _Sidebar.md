@@ -1,9 +1,10 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
-[Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
-[Git & Bash guides](https://github.com/bgpedersen/web-dev-guides/wiki/Git-&-Bash)
+Other
 
-[SASS Guides](https://github.com/bgpedersen/web-dev-guides/wiki/SASS-guides)
+* [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
+* [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
+* [SASS Guides](https://github.com/bgpedersen/web-dev-guides/wiki/SASS-guides)
 
 Angular
 
