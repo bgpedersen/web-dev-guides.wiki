@@ -19,3 +19,4 @@ AngularJS
 
 
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
+* [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Testing)
