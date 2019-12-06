@@ -1,7 +1,7 @@
 **All official guides says to use Karma with Jasmine. Because technology evolves, this is no longer a good option for testing an up to date AngularJS application using Webpack.**
 
 # TL;DR
-Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated version of [Mocha Webpack](https://github.com/zinserjan/mocha-webpack) together with assert library [UnexpectedJS](http://unexpected.js.org/) and Sinon for mocking and also unexpected-sinon to expand unexpected with function calls test.
+Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated version of [Mocha Webpack](https://github.com/zinserjan/mocha-webpack) together with assert library [UnexpectedJS](http://unexpected.js.org/) and [Sinon](https://sinonjs.org/releases/latest/mocks/) for mocking and [unexpected-sinon](https://github.com/unexpectedjs/unexpected-sinon) for extending unexpected asserts
 
 # Why [Mocha Pack](https://github.com/sysgears/mochapack) ?
 * Runs in NodeJS with pure javascript (no browser)
@@ -9,7 +9,19 @@ Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated ver
 * Runs very well together with Webpack, meaning
   * Uses dependency graph, so when running in watch mode, only run tests that are in the dependency of the code being changed
   * Uses source maps very well, to give feedback about where error happens and stack trace 
-* Runs very well with assert library like [UnexpectedJS](http://unexpected.js.org/) to build on top of Mocha assert
+* Runs very well with assert library [UnexpectedJS](http://unexpected.js.org/) to build on top of Mocha assert
+* Runs very well with extending UnexpectedJS asserts with [Unexpected-Sinon](https://github.com/unexpectedjs/unexpected-sinon)
+* Runs very well with [Sinon](https://sinonjs.org/releases/latest/mocks/) for mock
+
+Tip: To test variables inside promises that you dont know when is finished, create this global function, import it
+```javascript
+export function flushPromises() {
+  return new Promise(resolve => setImmediate(resolve));
+}
+```
+..and call it  before the expects that tests for variables inside a promise:
+`await flushPromises();`
+This will run on next NodeJS tick, when all promises are done.
 
 # Why not [Karma](https://github.com/karma-runner/karma)?
 * Karma runs in a browser (psst headless option is still a invisible browser). Because Karma runs in a browser, running tests takes a long time.
