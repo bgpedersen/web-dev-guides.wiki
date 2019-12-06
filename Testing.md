@@ -1,11 +1,11 @@
 **All official guides says to use Karma with Jasmine. Because technology evolves, this is no longer a good option for testing an up to date AngularJS application using Webpack.**
 
 # TL;DR
-Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated version of [Mocha Webpack](https://github.com/zinserjan/mocha-webpack) together with assert library [UnexpectedJS](http://unexpected.js.org/).
+Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated version of [Mocha Webpack](https://github.com/zinserjan/mocha-webpack) together with assert library [UnexpectedJS](http://unexpected.js.org/) and Sinon for mocking and also unexpected-sinon to expand unexpected with function calls test.
 
 # Why [Mocha Pack](https://github.com/sysgears/mochapack) ?
 * Runs in NodeJS with pure javascript (no browser)
-* Doesn't have to inject Angular og JQuery, so it can mock everything as you expect them to behave, so nothing runs out of your control
+* Doesn't have to inject Angular og JQuery, so you can mock everything as you expect them to be and behave, so nothing runs out of your control
 * Runs very well together with Webpack, meaning
   * Uses dependency graph, so when running in watch mode, only run tests that are in the dependency of the code being changed
   * Uses source maps very well, to give feedback about where error happens and stack trace 
