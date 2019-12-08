@@ -6,6 +6,7 @@ Other
 * [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
 * [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [SASS (SCSS)](https://github.com/bgpedersen/web-dev-guides/wiki/SASS-(SCSS))
+* [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
 
 Angular
 
