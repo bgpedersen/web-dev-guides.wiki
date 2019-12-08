@@ -13,6 +13,7 @@ Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. 
 
 .img {
   max-width: 100%;
+  max-height: 100%;
   overflow: hidden;
 }
 ```
