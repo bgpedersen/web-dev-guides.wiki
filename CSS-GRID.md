@@ -1,2 +1,20 @@
 # Visually easy web overview guide
-[CSS Grid visual web guide](http://grid.malven.co/)
+[Grid Malven - CSS Grid visual web guide](http://grid.malven.co/)
+
+# Content overflowing your grid container/viewport?
+Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. Example:
+```css
+#imgEditContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 5px;
+  justify-items: center;
+}
+
+.img {
+  max-width: 100%;
+  overflow: hidden;
+}
+```
+
+Read more: [Preventing a grid blowout](https://css-tricks.com/preventing-a-grid-blowout/)
