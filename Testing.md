@@ -33,3 +33,197 @@ This will run on next NodeJS tick, when all promises are done.
 # Why not [Jest](https://github.com/facebook/jest)?
 * Jest runs its own runner (black box), where it mocks several Node commands etc. So you will not have access to all normal node functionality like import, export and others.
 * Jest runs several process in parallel, meaning if there are cross dependencies between the processes, it is very hard to debug.
+
+## Example of AngularJS test file
+```typescript
+import 'mocha';
+
+import { flushPromises } from '@test/helpers';
+import Sinon = require('sinon');
+
+import bookableItemController from './bookableItemController';
+
+interface AnyScope {
+  [k: string]: any;
+}
+
+let expect = require('unexpected').clone();
+expect.use(require('unexpected-sinon'));
+
+describe('Bookable item controller', function() {
+  let institutionId;
+  let bookableItemService;
+  let $scope: AnyScope;
+  let $rootScope;
+  let Flash;
+  let $q;
+  let authentication;
+  let uploadService;
+  let $confirm;
+  let $stateParams;
+  let LB;
+  let itemService;
+  let $state;
+  let $exceptionHandler;
+  let notificationItemService;
+
+  beforeEach(async function() {
+    institutionId = 1;
+    bookableItemService = {
+      getBookableTypeItem: Sinon.stub()
+    };
+
+    $scope = {
+      user: {
+        isSuperuser: false
+      },
+      $parent: { institution: { id: 1 } },
+      setFocus: Sinon.stub(),
+      $on: Sinon.stub()
+    };
+    $rootScope = {
+      $on: Sinon.stub(),
+      $broadcast: Sinon.stub()
+    };
+
+    Flash = {};
+    $q = {};
+    authentication = {
+      getCookie: Sinon.stub()
+        .withArgs('institution')
+        .returns(institutionId)
+    };
+
+    uploadService = {};
+    $confirm = Sinon.stub().resolves();
+    $stateParams = {};
+    LB = {
+      getDepartments: Sinon.stub().resolves([{ id: 1 }]),
+      getResidents: Sinon.stub().resolves([{ id: 1 }]),
+      getEmployees: Sinon.stub().resolves([{ id: 1 }]),
+      fetchAllItems: Sinon.stub().resolves([{ id: 1 }]),
+      getExternalDepartments: Sinon.stub().resolves([{ id: 1 }]),
+      getBookableCountFutureBookings: Sinon.stub().resolves({ count: 5 }),
+      deleteItem: Sinon.stub().resolves({})
+    };
+    itemService = {};
+    $state = {
+      go: Sinon.stub()
+    };
+    $exceptionHandler = {};
+    notificationItemService = {
+      getReminders: Sinon.stub(),
+      getRemindersEnd: Sinon.stub()
+    };
+  });
+
+  describe('Controller checks', function() {
+    it('Should not call state.go when has institution id', async function() {
+      bookableItemController(
+        $scope,
+        $rootScope,
+        bookableItemService,
+        Flash,
+        $q,
+        authentication,
+        uploadService,
+        $confirm,
+        $stateParams,
+        LB,
+        itemService,
+        $state,
+        $exceptionHandler,
+        notificationItemService
+      );
+      await flushPromises();
+      expect($state.go, 'was not called');
+      expect($scope.departments, 'to satisfy', [{ id: 1 }]);
+    });
+    it('Should go to main.booking.bookable when no institution id', async function() {
+      $scope.$parent.institution = {};
+      bookableItemController(
+        $scope,
+        $rootScope,
+        bookableItemService,
+        Flash,
+        $q,
+        authentication,
+        uploadService,
+        $confirm,
+        $stateParams,
+        LB,
+        itemService,
+        $state,
+        $exceptionHandler,
+        notificationItemService
+      );
+      await flushPromises();
+      expect($state.go, 'to have a call satisfying', ['main.booking.bookable']);
+    });
+  });
+
+  describe('Controller actions', function() {
+    beforeEach(async function() {
+      bookableItemController(
+        $scope,
+        $rootScope,
+        bookableItemService,
+        Flash,
+        $q,
+        authentication,
+        uploadService,
+        $confirm,
+        $stateParams,
+        LB,
+        itemService,
+        $state,
+        $exceptionHandler,
+        notificationItemService
+      );
+      await flushPromises();
+    });
+    describe('Deleting a Bookable', function() {
+      it('Should delete a Bookable when confirmed', async function() {
+        $scope.user.isSuperuser = true;
+        $scope.editItem = {
+          id: 1,
+          title: 'test',
+          user: $scope.user.isSuperuser
+        };
+        $scope.delete();
+        await flushPromises();
+        expect(LB.getBookableCountFutureBookings, 'to have a call satisfying', {
+          args: [1]
+        });
+        expect($confirm, 'to have a call satisfying', {
+          args: [
+            expect
+              .it('to be an object')
+              .and('to satisfy', { item: { inUseByCount: 5 } }),
+            expect.it('to be an object')
+          ]
+        });
+        expect(LB.deleteItem, 'to have a call satisfying', {
+          args: ['Bookables', { id: 1, institutionId: 1, status: 0 }]
+        });
+        expect($rootScope.$broadcast, 'to have a call satisfying', {
+          args: ['item:deleted']
+        });
+      });
+      it('Should not delete a Bookable when pressing cancel', async function() {
+        $scope.user.isSuperuser = true;
+        $scope.editItem = {
+          id: 1,
+          title: 'test',
+          user: $scope.user.isSuperuser
+        };
+        $confirm.onCall(0).rejects();
+        $scope.delete();
+        await flushPromises();
+        expect(LB.deleteItem, 'was not called');
+      });
+    });
+  });
+});
+
+```
