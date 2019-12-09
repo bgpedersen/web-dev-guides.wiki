@@ -2,6 +2,8 @@
 
 # TL;DR
 Use [Mocha Pack](https://github.com/sysgears/mochapack), which is an updated version of [Mocha Webpack](https://github.com/zinserjan/mocha-webpack) together with assert library [UnexpectedJS](http://unexpected.js.org/) and [Sinon](https://sinonjs.org/releases/latest/mocks/) for mocking and [unexpected-sinon](https://github.com/unexpectedjs/unexpected-sinon) for extending unexpected asserts
+* [UnexpectedJS assertions](http://unexpected.js.org/assertions/any/to-be/)
+* [UnexpectedJS Sinon assertions](https://unexpected.js.org/unexpected-sinon/assertions/spy/was-called/)
 
 # Why [Mocha Pack](https://github.com/sysgears/mochapack) ?
 * Runs in NodeJS with pure javascript (no browser)
