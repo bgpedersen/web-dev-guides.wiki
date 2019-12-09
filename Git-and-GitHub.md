@@ -9,3 +9,5 @@
 
 # Mirror GitHub repository
 * [Mirror GitHub Repo](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository)
+
+To update the mirror, run `git remote update` on the mirror and push.
