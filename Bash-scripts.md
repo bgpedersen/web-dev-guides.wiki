@@ -48,3 +48,6 @@ else
 fi
 ```
 save pressing `ctrl + D`
+
+# Auto rename folders and files to kebab case ex mapsItemController -> maps-item-controller
+[Rename 2 Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)
