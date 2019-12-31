@@ -1,10 +1,19 @@
-Angular testing - with fast headless browser for CI/DI (to test in same environment as users, instead of direct nodeJS)
+# Angular testing 
 
-Official, also includes CircleCI setup
-https://angular.io/guide/testing
+_With fast headless browser for CI/DI (to test in same environment as users, instead of direct nodeJS)_
 
-Little old, but still relevant 
-https://developers.google.com/web/updates/2017/06/headless-karma-mocha-chai
+**Official, also includes CircleCI setup**
 
-(PS don't use the PhantomJS part, it's deprecated)
-https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c
+* [Official Angular Testing](https://angular.io/guide/testing)
+
+**Angular Unit Test and disabled sourcemaps CI Setup**
+
+* [Angular unit test in CI](https://www.codementor.io/@dzhuneyt/how-to-run-angular-unit-tests-in-ci-10304lgzis)
+
+**Little old, but still relevant**
+
+* [Headless Karma Mochi Chai](https://developers.google.com/web/updates/2017/06/headless-karma-mocha-chai)
+
+**(PS don't use the PhantomJS part, it's deprecated)**
+
+* [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
