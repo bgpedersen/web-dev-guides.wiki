@@ -16,7 +16,7 @@ AngularJS
 
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Testing)
-* [AngularJS to Angular Migration]()
+* [AngularJS to Angular Migration](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS-to-Angular-Migration)
 
 Other
 
