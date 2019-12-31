@@ -1,23 +1,23 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
-Other
+CSS/SCSS
 
 * [CSS GRID](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-GRID)
-* [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
-* [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [SASS (SCSS)](https://github.com/bgpedersen/web-dev-guides/wiki/SASS-(SCSS))
-* [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
 
 Angular
-
 
 * [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 * [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
 
-
 AngularJS
-
 
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-i18n-(AngularJS))
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Testing)
+
+Other
+
+* [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
+* [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
+* [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
