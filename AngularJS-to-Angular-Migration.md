@@ -45,6 +45,7 @@ Incremental Migration: Hybrid app, begge frameworks på samme tid. ngUpgrade mod
 
 
 **Fase 1: Bootstrapping**
+
 * Lav ny Angular sample app med Cli og flyt filer (se video) til AngularJS app. Installer packages fra package.json fra sample app + nogle ekstra for hybriden. Fjern gamle AngularJS packages og gamle npm scripts.
 * Ændre angular.json, projekt navn, applikation prefix, SCSS style, global styles, global scripts.
 * Kopier fra sample src/styles.scss med global styles. Kopier og ændre src/tslint.json med din app prefix til nye components creation.
@@ -58,6 +59,7 @@ Incremental Migration: Hybrid app, begge frameworks på samme tid. ngUpgrade mod
 
 
 **Fase 2: Migration**
+
 Før migration lav strategi for hvad man migrerer først. Det anbefales at brug ‘Bottom-up’ strategi, dvs. omskrive angularjs sub components til angular, fordi det nemmere at downgrade fra Angular 7 til AngularJS og bruge dem i gamle angularjs kode. Hvis man bruger ‘Top Up’, altså opgradere angularjs til at kunne bruges i angular, skal man omskrive til component directives og bruge upgrade. Per Feature modules er bedst at migrerer. Interceptors kan ikke migreres. Begge versioner skal kører parallelt.
 
 * Lav alt kode til single funktion/es6/ts classes så de kan importes. Brug evt. component decorator. Inject med constructors. Lav bindings. Lav life cycles. Migrer template syntax fra ajs til Angular. Se Angular.io/guide/cheatsheet. Man kan bruge tool ng-lift til at gøre dette automatisk.
