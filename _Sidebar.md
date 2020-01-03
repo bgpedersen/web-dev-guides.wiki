@@ -7,6 +7,7 @@ CSS/SCSS
 
 Angular
 
+* [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 * [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
