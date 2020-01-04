@@ -12,6 +12,7 @@ Angular
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 * [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Testing)
+* 
 
 AngularJS
 
