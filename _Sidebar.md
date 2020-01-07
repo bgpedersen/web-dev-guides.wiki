@@ -1,5 +1,8 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
+Webpack
+* [Typings / Definitions](https://github.com/bgpedersen/web-dev-guides/wiki/Typings)
+
 CSS/SCSS
 
 * [CSS GRID](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-GRID)
