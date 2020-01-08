@@ -23,6 +23,9 @@ AngularJS
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Testing)
 * [AngularJS to Angular Migration](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS-to-Angular-Migration)
 
+Images
+* [Placeholders](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders)
+
 Other
 
 * [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
