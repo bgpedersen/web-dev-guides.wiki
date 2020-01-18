@@ -17,6 +17,7 @@ Angular
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Testing)
 * [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
 * [Observables](https://github.com/bgpedersen/web-dev-guides/wiki/Observables)
+* [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
 
 AngularJS
 
