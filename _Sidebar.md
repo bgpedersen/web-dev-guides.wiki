@@ -16,6 +16,7 @@ Angular
 * [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Testing)
 * [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
+* [Observables](https://github.com/bgpedersen/web-dev-guides/wiki/Observables)
 
 AngularJS
 
