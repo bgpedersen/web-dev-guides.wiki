@@ -1,3 +1,3 @@
-# Web Dev Guides - wiki
+# Web Development Guides - wiki
 
-![arrow](https://www.clipartwiki.com/clipimg/detail/160-1600035_long-arrow-right-comments-arrow-right-icon-png.png)
+A collection of useful links and guides for developing web projects. 
