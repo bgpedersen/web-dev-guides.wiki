@@ -35,3 +35,4 @@ Other
 * [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
 * [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
+* [Regular Expression](https://github.com/bgpedersen/web-dev-guides/wiki/Regular-Expression)
