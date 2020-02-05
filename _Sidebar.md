@@ -13,12 +13,12 @@ Angular
 * [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
-* [Loading Indicator](https://github.com/bgpedersen/web-dev-guides/wiki/Loading-indicator)
 * [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Testing)
 * [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
 * [Observables](https://github.com/bgpedersen/web-dev-guides/wiki/Observables)
 * [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
 * [Styles / SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/Styles---SCSS)
+* [Angular Material](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Material)
 
 AngularJS
 
