@@ -11,25 +11,27 @@
       - storage
   - features
     - heroes
-      - components [pure presentation components, get data from page attributes]
-      - pages [routed components, get data from services, send to components via attributes]
+      - components [pure presentation components, get data from page attributes and services via rxjs]
+      - pages [routed components, get data from services, send to components via attributes or services via rxjs]
       - services [if only used in this feature]
       - models [if only used in this feature]
       - heroes-routing.module.ts
-      - heroes.module.ts (lazy loaded with loadChildren into app-routing.module.ts)
+      - heroes.module.ts (lazy loaded with loadChildren import into app-routing.module.ts)
   - shared
     - components [shared-footer, shared-header...] (keep shared name, to define area when used)
     - directives
     - pipes
     - validators
-    - shared.modules.ts [require CommonModule, FormsModule etc.]
+    - shared.modules.ts [import and export CommonModule, FormsModule .., never import services, import shared module in feature modules]
   - app-routing.module.ts
-  - app.component.html
+  - app.component.html (should only contain <router-outlet></router-outlet>)
   - app.module.ts
 - styles
   - abstracts (_mixins.scss, _variables.scss, _functions.scss ..)
-  - base (_reset.scss, _typography.scss ..)
-  - themes (_dark.scss, _light.scss ..)
+  - base (_reset.scss, _fonts.scss ..)
+  - overwrites (_fonts.scss, _reset.scss (I use Meyers https://www.npmjs.com/package/reset-css imported in this file))
+  - themes (theme.scss, imports angular material theme, files from my-theme folder, and sets up custom material theme)
+    - my-theme (_palette.scss, _my-theme.scss, _typography.scss)
   - main.scss (only import the partials in this file, nothing else)
 - assets
   - fonts
@@ -39,7 +41,9 @@
 
 ...
 
-angular.json (set styles to "src/styles/main.scss" and stylePreprocessorOptions to "includePaths": ["src/styles"] so you can @import starting from styles dir.) 
+# Hints
+* Style path: in angular.json, set styles to "src/styles/main.scss" and stylePreprocessorOptions to "includePaths": ["src/styles"] so you can @import starting from styles dir. I found that the autocomplete stopped working with this solution.
+* Scaffold new lazy loaded module with `ng g m features/my-feature --routing --route my-feature --module app.module -d`. If you want to follow the pages structure or add components to this feature, delete the component html,scss,ts parts from the module, routing folder and run `ng g c features/my-feature/dashboard --module my-feature.module -d`.
 
 
 **REFERENCES**
