@@ -37,3 +37,4 @@ Other
 * [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
 * [Regular Expression](https://github.com/bgpedersen/web-dev-guides/wiki/Regular-Expression)
+* [VS Code & Extensions](https://github.com/bgpedersen/web-dev-guides/wiki/Extensions)
