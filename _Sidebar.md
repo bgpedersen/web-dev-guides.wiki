@@ -10,7 +10,7 @@ CSS/SCSS
 * [Scroll](https://github.com/bgpedersen/web-dev-guides/wiki/Scroll)
 
 Angular
-- [External: Upgrade angular guide](https://update.angular.io/)
+* [External: Upgrade angular guide](https://update.angular.io/)
 * [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
