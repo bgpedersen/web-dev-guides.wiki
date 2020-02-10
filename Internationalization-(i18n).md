@@ -4,7 +4,7 @@
 
 
 # ngx-translate
-**!!! ngx-translate is not actively maintained anymore, so alternative is transloco or angular i18n. First one is runtime, second one compile a project per language see [ngx-translate issue](https://github.com/ngx-translate/core/issues/783) !!!**
+**!!! ngx-translate is not actively maintained anymore, so alternative is transloco or angular i18n. Key differences are that Transloco runs at runtime while Angular i18n compiles a project per language - [ngx-translate depcrecated](https://github.com/ngx-translate/core/issues/783) !!!**
 
 - [Github library](https://github.com/ngx-translate/core)
 - [Tutorial 1](https://www.codeandweb.com/blog/2019/06/06/how-to-translate-your-angular8-app-with-ngx-translate)
