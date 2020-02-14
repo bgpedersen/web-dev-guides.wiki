@@ -47,6 +47,7 @@
 
 
 **REFERENCES**
+- [Choosing the right file structure for angular in 2020](https://itnext.io/choosing-the-right-file-structure-for-angular-in-2020-and-beyond-a53a71f7eb05)
 - [Planning the Architecture of your Angular App, feb. 2019](https://itnext.io/planning-the-architecture-of-your-angular-app-a4840bfec13b)
 - [Structuring your sass projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
 - [Best practices talk](https://itnext.io/best-practices-in-angular-a8926fa02ae2)
