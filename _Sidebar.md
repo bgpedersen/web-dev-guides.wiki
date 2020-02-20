@@ -29,7 +29,7 @@ AngularJS
 * [UI Router](https://github.com/bgpedersen/web-dev-guides/wiki/UI-Router-for-AngularJS)
 
 Images
-* [Placeholders](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders)
+* [Placeholders & Free quality images](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders-&-Free-quality-images)
 
 Other
 
