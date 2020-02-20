@@ -5,3 +5,6 @@
 * Pexels.com
 * Pixabay.com
 * Unsplash.com
+
+# Rezize image online
+* Fotor.com
