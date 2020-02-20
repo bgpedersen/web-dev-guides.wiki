@@ -8,3 +8,6 @@
 
 # Rezize image online
 * Fotor.com
+
+# Optimize images online
+* Imagecompressor.com
