@@ -1,6 +1,5 @@
-* [Custom theme](#custom-theme)
-
 # Custom theme
+
 You can choose from existing material's palettes [material color selector](https://material.io/resources/color/) and use from there. 
 
 You can also use your own color, and generate a palette from that. To generate a palette, you can use [material color tool](https://material.io/inline-tools/color/) to generate all the shades from your chosen color and then manually make your palette from that or easier using auto script page generator [mcg.mbitson palette generator](http://mcg.mbitson.com/)
@@ -72,7 +71,7 @@ $profile-image-creator-theme: mat-light-theme(
 @include angular-material-theme($profile-image-creator-theme);
 
 ```
-
+# Typography
 To override typography, insert these lines in bottom of your main.scss
 ```scss
 // Define a custom typography config that overrides the font-family as well as the
