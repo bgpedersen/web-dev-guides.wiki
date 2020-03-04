@@ -1,3 +1,6 @@
+# Material icons
+[Material Icons](https://material.io/resources/icons/?style=baseline)
+
 # Custom theme
 
 You can choose from existing material's palettes [material color selector](https://material.io/resources/color/) and use from there. 
