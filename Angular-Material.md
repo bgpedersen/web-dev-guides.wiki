@@ -80,7 +80,11 @@ To override typography, insert these lines in bottom of your main.scss
 // Define a custom typography config that overrides the font-family as well as the
 // `headlines` and `body-1` levels.
 $custom-typography: mat-typography-config(
-  $font-family: "Montserrat"
+  $font-family: 'Montserrat'
 );
+// Override typography for all Angular Material, including mat-base-typography and all components.
+@include angular-material-typography($custom-typography);
 
+// Override the typography in the core CSS.
+@include mat-core($custom-typography);
 ```
