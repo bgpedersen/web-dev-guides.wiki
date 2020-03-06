@@ -1,8 +1,8 @@
 # Full website inspirations
-* [SiteInspire](siteinspire.com)
-* [Webdesign Inspiration](Webdesign-inspiration.com)
-* [Awwwards](Awwwards.com)
-* [Template monster](Templatemonster.com)
+* [SiteInspire](https://www.siteinspire.com/)
+* [Webdesign Inspiration](https://www.siteinspire.com/)
+* [Awwwards](https://www.awwwards.com/)
+* [Template monster](https://www.templatemonster.com/)
 
 # Colors
 * [Flat Colors UI](http://www.flatcolorsui.com/)
