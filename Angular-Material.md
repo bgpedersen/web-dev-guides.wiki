@@ -2,22 +2,25 @@
 [Material Icons](https://material.io/resources/icons/?style=baseline)
 
 # Custom theme
+Choose from existing material's palettes [material color selector](https://material.io/resources/color/) or use [material color tool](https://material.io/inline-tools/color/) or easier using auto script page generator [mcg.mbitson palette generator](http://mcg.mbitson.com/)
 
-You can choose from existing material's palettes [material color selector](https://material.io/resources/color/) and use from there. 
+When you have your palette, insert the load only once needed logic to main.scss, and the variables seperated, so they can be imported elsewhere (remove the custom typography part out, if you want):
 
-You can also use your own color, and generate a palette from that. To generate a palette, you can use [material color tool](https://material.io/inline-tools/color/) to generate all the shades from your chosen color and then manually make your palette from that or easier using auto script page generator [mcg.mbitson palette generator](http://mcg.mbitson.com/)
-
-When you have your palette, insert it to your main.scss to generate the theme:
+main.scss:
 ```
-// Custom Theming for Angular Material
-// For more information: https://material.angular.io/guide/theming
 @import '~@angular/material/theming';
-// Plus imports for other components in your app.
+@import 'abstracts/variables';
 
-// Include the common styles for Angular Material. We include this here so that you only
-// have to load a single css file for Angular Material in your app.
-// Be sure that you only ever include this mixin once!
-@include mat-core();
+$custom-typography: mat-typography-config(
+  $font-family: 'Montserrat'
+);
+@include angular-material-typography($custom-typography);
+@include mat-core($custom-typography);
+@include angular-material-theme($theme);
+```
+_variables.scss:
+```
+@import '~@angular/material/theming';
 
 $md-custom-primary: (
   50: #e0f2f1,
@@ -52,39 +55,38 @@ $md-custom-primary: (
   )
 );
 
-// Define the palettes for your theme using the Material Design palettes available in palette.scss
-// (imported above). For each palette, you can optionally specify a default, lighter, and darker
-// hue. Available color palettes: https://material.io/design/color/
-$profile-image-creator-primary: mat-palette($md-custom-primary);
-$profile-image-creator-accent: mat-palette($mat-cyan, 800);
-
-// The warn palette is optional (defaults to red).
-$profile-image-creator-warn: mat-palette($mat-red);
-
 // Create the theme object (a Sass map containing all of the palettes).
-$profile-image-creator-theme: mat-light-theme(
-  $profile-image-creator-primary,
-  $profile-image-creator-accent,
-  $profile-image-creator-warn
+$theme: mat-light-theme(
+  mat-palette($md-custom-primary),
+  mat-palette($mat-cyan, 800),
+  mat-palette($mat-red)
+);
+$theme: mat-dark-theme(
+  mat-palette($md-custom-primary),
+  mat-palette($mat-cyan, 800),
+  mat-palette($mat-red)
 );
 
-// Include theme styles for core and each component used in your app.
-// Alternatively, you can import and @include the theme mixins for each component
-// that you are using.
-@include angular-material-theme($profile-image-creator-theme);
+// Variables to access in all project
+$primary: map-get($theme, primary);
+$accent: map-get($theme, accent);
+$warn: map-get($theme, warn);
+
+$color-white: #fff;
+$color-black: #000;
+```
+
+Using the palette and your own variables like so
+```
+footer {
+  background-color: mat-color($primary, 500);
+  color: $color-white;
+}
 
 ```
-# Typography
-To override typography, insert these lines in bottom of your main.scss
-```scss
-// Define a custom typography config that overrides the font-family as well as the
-// `headlines` and `body-1` levels.
-$custom-typography: mat-typography-config(
-  $font-family: 'Montserrat'
-);
-// Override typography for all Angular Material, including mat-base-typography and all components.
-@include angular-material-typography($custom-typography);
-
-// Override the typography in the core CSS.
-@include mat-core($custom-typography);
-```
+**References**
+* https://ajonp.com/courses/angularmaterial/angular-material-theming/
+* https://blog.thoughtram.io/angular/2017/05/23/custom-themes-with-angular-material.html
+* https://material.angular.io/guide/theming-your-components
+* https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
+* https://medium.com/@aleixsuau/how-to-use-angular-material-2-sass-variables-in-your-components-76ce0203f126
