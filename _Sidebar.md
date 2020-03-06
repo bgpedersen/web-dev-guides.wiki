@@ -18,7 +18,7 @@ Angular
 * [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
 * [Observables](https://github.com/bgpedersen/web-dev-guides/wiki/Observables)
 * [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
-* [Styles / SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/Styles---SCSS)
+* [Styles & SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/Styles-&-SCSS)
 * [Angular Material](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Material)
 
 AngularJS
