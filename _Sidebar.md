@@ -14,7 +14,7 @@ Angular
 * [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
-* [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Testing)
+* [Testing in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-Angular)
 * [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
 * [Observables](https://github.com/bgpedersen/web-dev-guides/wiki/Observables)
 * [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
