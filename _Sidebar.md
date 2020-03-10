@@ -13,7 +13,7 @@ Angular
 * [External: Upgrade angular guide](https://update.angular.io/)
 * [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
-* [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
+* [i18n in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-Angular)
 * [Testing in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-Angular)
 * [RxJS in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/RxJS-in-Angular)
 * [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
