@@ -6,7 +6,7 @@ Webpack
 CSS/SCSS
 
 * [CSS GRID](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-GRID)
-* [Styling](https://github.com/bgpedersen/web-dev-guides/wiki/Styling)
+* [CSS guides and tips](https://github.com/bgpedersen/web-dev-guides/wiki/Styling)
 * [Scroll](https://github.com/bgpedersen/web-dev-guides/wiki/Scroll)
 
 Angular
