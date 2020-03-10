@@ -1,5 +1,26 @@
 # Material icons
-[Material Icons](https://material.io/resources/icons/?style=baseline)
+To use Material icons, import (and export) `MatIconModule`
+
+shared.module.ts
+```typescript
+import { CommonModule } from '@angular/common';
+import { NgModule } from '@angular/core';
+import { MatIconModule } from '@angular/material/icon';
+
+import { SharedFooterComponent } from './components/shared-footer/shared-footer.component';
+import { SharedHeaderComponent } from './components/shared-header/shared-header.component';
+
+@NgModule({
+  declarations: [SharedHeaderComponent, SharedFooterComponent],
+  imports: [CommonModule, MatIconModule],
+  exports: [SharedHeaderComponent, SharedFooterComponent, MatIconModule]
+})
+export class SharedModule {}
+```
+Insert in HTML `<mat-icon>cloud_download</mat-icon>` with the name picked from [Material Icons](https://material.io/resources/icons)
+
+References
+* [Angular Material Icons](https://material.angular.io/components/icon/overview)
 
 # Custom theme
 Choose from existing material's palettes [material color selector](https://material.io/resources/color/) or use [material color tool](https://material.io/inline-tools/color/) or easier using auto script page generator [mcg.mbitson palette generator](http://mcg.mbitson.com/)
