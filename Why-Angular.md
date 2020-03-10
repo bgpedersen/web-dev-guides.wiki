@@ -1,1 +1,0 @@
-Short article [Why I choose angular going into 2020](https://medium.com/better-programming/why-i-chose-angular-going-into-2020-7fa08c67099c)
