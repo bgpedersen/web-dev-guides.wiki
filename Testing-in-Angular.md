@@ -1,4 +1,4 @@
-# Angular testing 
+# Testing in Angular
 
 _With fast headless browser for CI/DI (to test in same environment as users, instead of direct nodeJS)_
 
