@@ -35,6 +35,6 @@ Other
 * [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [HTML Canvas](https://github.com/bgpedersen/web-dev-guides/wiki/HTML-Canvas)
 * [Regular Expression](https://github.com/bgpedersen/web-dev-guides/wiki/Regular-Expression)
-* [VS Code & Extensions](https://github.com/bgpedersen/web-dev-guides/wiki/Extensions)
+* [VS Code & Extensions](https://github.com/bgpedersen/web-dev-guides/wiki/VS-Code-&-extensions)
 * [Web Design Inspiration](https://github.com/bgpedersen/web-dev-guides/wiki/Web-Design-inspiration)
 * [DateTime libraries](https://github.com/bgpedersen/web-dev-guides/wiki/DateTime-libraries)
