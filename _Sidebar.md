@@ -15,7 +15,6 @@ Angular
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [Internationalization (i18n)](https://github.com/bgpedersen/web-dev-guides/wiki/Internationalization-(i18n))
 * [Testing in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-Angular)
-* [Reactive Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Reactive-Architecture)
 * [RxJS in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/RxJS-in-Angular)
 * [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
 * [SCSS in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/SCSS-in-Angular)
