@@ -25,7 +25,7 @@ AngularJS
 * [i18n in AngularJs](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-AngularJS)
 * [Testing in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-AngularJS)
 * [AngularJS to Angular Migration](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS-to-Angular-Migration)
-* [UI Router](https://github.com/bgpedersen/web-dev-guides/wiki/UI-Router-for-AngularJS)
+* [UI Router in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/UI-Router-in-AngularJS)
 
 Images
 * [Placeholders, free images and online editors](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders,-free-images-and-online-editors)
