@@ -11,7 +11,6 @@ CSS/SCSS
 
 Angular
 * [External: Upgrade angular guide](https://update.angular.io/)
-* [Why Angular?](https://github.com/bgpedersen/web-dev-guides/wiki/Why-Angular)
 * [Files Architecture](https://github.com/bgpedersen/web-dev-guides/wiki/Architecture)
 * [i18n in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-Angular)
 * [Testing in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-Angular)
