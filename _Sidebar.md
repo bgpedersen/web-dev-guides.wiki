@@ -23,7 +23,7 @@ Angular
 AngularJS
 
 * [i18n in AngularJs](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-AngularJS)
-* [Testing](https://github.com/bgpedersen/web-dev-guides/wiki/Testing)
+* [Testing in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-AngularJS)
 * [AngularJS to Angular Migration](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS-to-Angular-Migration)
 * [UI Router](https://github.com/bgpedersen/web-dev-guides/wiki/UI-Router-for-AngularJS)
 
