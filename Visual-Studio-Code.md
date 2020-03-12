@@ -3,6 +3,9 @@
   * [Extentions I use](#extentions-i-use)
   * [Prettier](#prettier)
 
+**Web guides**
+* [Setup VS Code as GIT editor](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git)
+
 ## Extensions
 
 ### Extentions I use
