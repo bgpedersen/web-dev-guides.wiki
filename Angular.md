@@ -1,7 +1,7 @@
 ## Contents
 * [Best practice Angular 9 file architecture that scales well](#best-practice-angular-9-file-architecture-that-scales-well)
-* [SCSS relative import fix to avoid relative hell]()
-* [Scaffolding lazy loaded modules]()
+* [SCSS relative import fix to avoid relative hell](#scss-relative-import-fix-to-avoid-relative-hell)
+* [Scaffolding lazy loaded modules](#scaffolding-lazy-loaded-modules)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
