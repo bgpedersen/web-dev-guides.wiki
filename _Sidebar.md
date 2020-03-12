@@ -3,9 +3,6 @@
 Languages
 * [Typescript](https://github.com/bgpedersen/web-dev-guides/wiki/Typescript)
 * [SCSS and SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-and-SCSS)
-
-
-* [CSS guides and tips](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-guides-and-tips)
 * [Scrolling tips](https://github.com/bgpedersen/web-dev-guides/wiki/Scrolling-tips)
 
 Angular
