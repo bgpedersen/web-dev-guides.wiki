@@ -9,6 +9,8 @@
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
+* [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
+* [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
 
 ## Best practice Angular 9 file architecture that scales well
 
