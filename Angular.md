@@ -10,6 +10,7 @@
 * [Angular Material](#angular-material)
    * [Material icons](#material-icons)
    * [Custom theme](#custom-theme)
+* [Template driven subscription using the async pipe](#template-driven-subscription-using-the-async-pipe)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
@@ -296,3 +297,29 @@ footer {
 * https://material.angular.io/guide/theming-your-components
 * https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
 * https://medium.com/@aleixsuau/how-to-use-angular-material-2-sass-variables-in-your-components-76ce0203f126
+
+## Template driven subscription using the async pipe
+Template driving and thus removing the subscribe handling.
+```typescript
+export class UserComponent implements OnInit  {
+
+  users$: Observable<User[]>
+
+  constructor(private userService: UserService) {}
+
+  ngOnInit(): void {
+    this.users$ = this.userService.getAll()
+  }
+}
+```
+
+```html
+<ul *ngIf="users$ | async as users; else indicator">
+  <li *ngFor="let user of users">
+    {{ user.name }}
+  </li>
+</ul>
+<ng-template #indicator>
+  <loading-indicator></loading-indicator>
+</ng-template>
+```
