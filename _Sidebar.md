@@ -6,15 +6,7 @@ Languages
 
 Frameworks
 * [Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Angular)
-
-* [i18n in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-Angular)
-* [Testing in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-Angular)
-* [RxJS in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/RxJS-in-Angular)
-* [Webpack in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack-in-Angular)
-* [SCSS in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/SCSS-in-Angular)
-* [Angular Material](https://github.com/bgpedersen/web-dev-guides/wiki/Angular-Material)
-
-AngularJS
+* [AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS)
 
 * [i18n in AngularJs](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-AngularJS)
 * [Testing in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-AngularJS)
