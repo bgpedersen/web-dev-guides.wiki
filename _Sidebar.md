@@ -4,7 +4,9 @@ Languages
 * [Typescript](https://github.com/bgpedersen/web-dev-guides/wiki/Typescript)
 * [CSS and SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-and-SCSS)
 
-Angular
+Frameworks
+* [Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Angular)
+
 * [External: Upgrade angular guide](https://update.angular.io/)
 * [Files architecture in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Files-architecture-in-Angular)
 * [i18n in Angular](https://github.com/bgpedersen/web-dev-guides/wiki/i18n-in-Angular)
