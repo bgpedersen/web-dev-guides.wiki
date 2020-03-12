@@ -94,8 +94,8 @@ let tOk = translations['TRANSLATION_ID3'];
 ```
 
 ### Webpack Angular Translate
-**References
-* [Webpack Angular Translate](https://github.com/MichaReiser/webpack-angular-translate)**
+**References**
+* [Webpack Angular Translate](https://github.com/MichaReiser/webpack-angular-translate)
 
 Automatic retrieve and build translation file using Webpack Angular Translate
 
