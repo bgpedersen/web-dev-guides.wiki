@@ -2,8 +2,7 @@
 
 Languages
 * [Typescript](https://github.com/bgpedersen/web-dev-guides/wiki/Typescript)
-* [SCSS and SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-and-SCSS)
-* [Scrolling tips](https://github.com/bgpedersen/web-dev-guides/wiki/Scrolling-tips)
+* [CSS and SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-and-SCSS)
 
 Angular
 * [External: Upgrade angular guide](https://update.angular.io/)
