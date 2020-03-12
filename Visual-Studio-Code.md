@@ -1,5 +1,11 @@
-# VS Code extentions i currently use
+## Contents
+* [Extensions](#extensions)
+  * [Extentions I use](#extentions-i-use)
+  * [Prettier](#prettier)
 
+## Extensions
+
+### Extentions I use
 *   Angular-BeastCode v8.1.2
 *   bracket-pair-colorizer-2 v0.0.29
 *   code-settings-sync v3.4.3
@@ -19,7 +25,7 @@
 *   vscode-typescript-tslint-plugin v1.2.3
 *   vscode-yaml v0.6.1
 
-# Prettier
+### Prettier
 Use prettier to follow a set of styling rules. VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here. For example if you need single quotes to work properbly, use here
 ```json
 {
