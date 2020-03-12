@@ -6,11 +6,13 @@
    * [Transloco](#transloco)
    * [ngx-translate](#ngx-translate)
 * [Testing](#testing)
+* [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
 * [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
 * [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
+* [Personalize your angular build with webpack](https://dzone.com/articles/personalize-your-angular-build-with-webpack)
 
 ## Best practice Angular 9 file architecture that scales well
 
@@ -130,3 +132,27 @@ _With fast headless browser for CI/DI (to test in same environment as users, ins
 
 * [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
 
+## Analyze your bundle with webpack analyzer 
+* Install analyzer `npm install webpack-bundle-analyzer --save-dev`
+* modify your package.json scripts section with `"analyze": "ng build --prod --stats-json && webpack-bundle-analyzer dist/profile-image-creator/stats-es2015.json"`
+* npm run analyze
+
+Replace `/profile-image-creator/` with your project name. 
+
+**Reading the bundle output**
+
+* stat
+
+This is the "input" size of your files, before any transformations like minification.
+It is called "stat size" because it's obtained from Webpack's stats object.
+
+* parsed
+
+This is the "output" size of your files. If you're using a Webpack plugin such as Uglify, then this value will reflect the minified size of your code.
+
+* gzip
+
+This is the size of running the parsed bundles/modules through gzip compression.
+
+**References**
+* [Webpack bundle analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)
