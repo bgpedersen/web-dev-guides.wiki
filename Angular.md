@@ -7,6 +7,9 @@
    * [ngx-translate](#ngx-translate)
 * [Testing](#testing)
 * [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
+* [Angular Material](#angular-material)
+   * [Material icons](#material-icons)
+   * [Custom theme](#custom-theme)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
