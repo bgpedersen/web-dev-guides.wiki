@@ -5,6 +5,7 @@
 * [i18n Internationalization](#i18n-internationalization)
    * [Transloco](#transloco)
    * [ngx-translate](#ngx-translate)
+* [Testing](#testing)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
