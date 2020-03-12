@@ -1,7 +1,6 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
-Webpack
-* [Typings / Definitions](https://github.com/bgpedersen/web-dev-guides/wiki/Typings)
+* [Webpack](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack)
 
 CSS/SCSS
 
