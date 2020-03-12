@@ -1,11 +1,12 @@
 ## Contents
 * [CSS GRID](#css-grid)
-  * [Web guides](#web-guide)
   * [Prevent content overflow grid container](#prevent-content-overflow-grid-container)
+* [Reset and normalize](#reset-and-normalize)
+* [SCSS Architecture](#scss-architecture)
+* [Media queries](#media-queries)
 
 ## CSS GRID
-
-### Web guides
+**Guides**
 * [Grid Malven - CSS Grid visual web guide](http://grid.malven.co/)
 * [Preventing a grid blowout](https://css-tricks.com/preventing-a-grid-blowout/)
 
@@ -25,3 +26,14 @@ Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. 
   overflow: hidden;
 }
 ```
+
+## Reset and normalize
+Easy reset using [reset-css](https://www.npmjs.com/package/reset-css). Install `npm install reset-css --save`and import `@import '~reset-css';`
+
+## SCSS architecture
+**Guides**
+* [Structuring your sass projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
+
+## Media queries
+**Guides**
+* [Writing media-queries with sass mixins](https://itnext.io/writing-media-queries-with-sass-mixins-3ea591ea3ea4)
