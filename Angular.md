@@ -2,6 +2,9 @@
 * [Best practice Angular 9 file architecture that scales well](#best-practice-angular-9-file-architecture-that-scales-well)
 * [SCSS relative import fix to avoid relative hell](#scss-relative-import-fix-to-avoid-relative-hell)
 * [Scaffolding lazy loaded modules](#scaffolding-lazy-loaded-modules)
+* [i18n Internationalization](#i18n-internationalization)
+   * [Transloco](#transloco)
+   * [ngx-translate](#ngx-translate)
 
 **Web guides**
 * [Upgrade Angular guide](https://update.angular.io/)
@@ -51,3 +54,59 @@ Style path: in angular.json, set styles to "src/styles/main.scss" and stylePrepr
 
 ## Scaffolding lazy loaded modules
 Scaffold new lazy loaded module with `ng g m features/my-feature --routing --route my-feature --module app.module -d`. If you want to follow the pages structure or add components to this feature, delete the component html,scss,ts parts from the module, routing folder and run `ng g c features/my-feature/dashboard --module my-feature.module -d`.
+
+## i18n (internationalization)
+### Transloco
+* [transloco](https://netbasal.gitbook.io/transloco/)
+* [comparison-to-other-libraries](https://netbasal.gitbook.io/transloco/comparison-to-other-libraries)
+
+### ngx-translate
+**ngx-translate is not actively maintained anymore, so alternative is transloco or angular i18n. Key differences are that Transloco runs at runtime while Angular i18n compiles a project per language - [ngx-translate issue thread](https://github.com/ngx-translate/core/issues/783)**
+
+- [Github library](https://github.com/ngx-translate/core)
+- [Tutorial 1](https://www.codeandweb.com/blog/2019/06/06/how-to-translate-your-angular8-app-with-ngx-translate)
+- [Tutorial 2](https://ionicframework.com/docs/v3/developer-resources/ng2-translate/)
+
+JSON translation file example da.json:
+```json
+{
+  "login": {
+    "email": "This is your email {{email}}"
+  }
+}
+```
+
+HTML examples
+```html
+<!-- As content key -->
+<ANY translate>
+  login.email
+</ANY>
+
+<!-- As content key with params -->
+<ANY translate [translateParams]="{email: 'world'}">
+  login.email
+</ANY>
+
+<!-- If translation contains html markup -->
+<ANY [innerHTML]="'login.email' | translate">
+</ANY>
+
+<!-- As an attributes -->
+<ANY
+  [attr.placeholder]="'login.email' | translate"
+></ANY>
+```
+
+TS example using the observable
+```typescript
+this.translateService
+  .get(['global.chooseResident', 'global.cancel'])
+  .pipe(take(1))
+  .subscribe(async tValues => {
+    let tChooseResident = tValues['global.chooseResident'];
+    let tCancel = tValues['global.cancel'];
+  });
+```
+
+
