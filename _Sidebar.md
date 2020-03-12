@@ -1,6 +1,7 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
-* [Webpack](https://github.com/bgpedersen/web-dev-guides/wiki/Webpack)
+Languages
+* [Typescript](https://github.com/bgpedersen/web-dev-guides/wiki/Typescript)
 
 CSS/SCSS
 
