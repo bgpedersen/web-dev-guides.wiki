@@ -8,10 +8,6 @@ Frameworks
 * [Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Angular)
 * [AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS)
 
-* [Testing in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/Testing-in-AngularJS)
-* [AngularJS to Angular Migration](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS-to-Angular-Migration)
-* [UI Router in AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/UI-Router-in-AngularJS)
-
 Images
 * [Placeholders, free images and online editors](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders,-free-images-and-online-editors)
 
