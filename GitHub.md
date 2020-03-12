@@ -1,12 +1,14 @@
-# Windows: Setup SSH with Github
-* [Windows: Setup SSH with Github](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
+## Contents
+* [Mirror GitHub repository](mirror-github-repository)
 
-# GitHub Markdown Cheatsheet
+**Web guides**
+* [Windows: Setup SSH with Github](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 * [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Basic formatting syntax markdown](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 
-# Mirror GitHub repository
-Reference: [Mirror GitHub Repo](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository#mirroring-a-repository-in-another-location)
+### Mirror GitHub repository
+**References**
+* [Mirror GitHub Repo](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository#mirroring-a-repository-in-another-location)
 
 1. Open Git Bash Terminal
 2. Create a bare mirrored clone of the original repository you want to mirror
