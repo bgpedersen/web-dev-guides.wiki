@@ -9,6 +9,9 @@ Frameworks
 * [Angular](https://github.com/bgpedersen/web-dev-guides/wiki/Angular)
 * [AngularJS](https://github.com/bgpedersen/web-dev-guides/wiki/AngularJS)
 
+Tools & Editors
+* [Visual Studio Code](https://github.com/bgpedersen/web-dev-guides/wiki/Visual-Studio-Code)
+
 Images
 * [Placeholders, free images and online editors](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders,-free-images-and-online-editors)
 
