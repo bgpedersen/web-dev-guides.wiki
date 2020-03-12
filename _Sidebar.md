@@ -11,13 +11,12 @@ Frameworks
 
 Tools & Editors
 * [Visual Studio Code](https://github.com/bgpedersen/web-dev-guides/wiki/Visual-Studio-Code)
+* [GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/GitHub)
 
 Images
 * [Placeholders, free images and online editors](https://github.com/bgpedersen/web-dev-guides/wiki/Placeholders,-free-images-and-online-editors)
 
 Other
-
-* [Git & GitHub](https://github.com/bgpedersen/web-dev-guides/wiki/Git-and-GitHub)
 * [Bash scripts](https://github.com/bgpedersen/web-dev-guides/wiki/Bash-scripts)
 * [Regular Expression](https://github.com/bgpedersen/web-dev-guides/wiki/Regular-Expression)
 * [Web Design Inspiration](https://github.com/bgpedersen/web-dev-guides/wiki/Web-Design-inspiration)
