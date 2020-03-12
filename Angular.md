@@ -13,6 +13,7 @@
 * [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
 * [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
 * [Personalize your angular build with webpack](https://dzone.com/articles/personalize-your-angular-build-with-webpack)
+* [How to share styles between Angular Components](https://dev.to/michaeljota/how-to-share-styles-between-angular-components-nhm)
 
 ## Best practice Angular 9 file architecture that scales well
 
@@ -55,7 +56,26 @@
   - images
 
 ## SCSS relative import fix to avoid relative hell
-Style path: in angular.json, set styles to "src/styles/main.scss" and stylePreprocessorOptions to "includePaths": ["src/styles"] so you can @import starting from styles dir. Just be aware, that the intellisense autocomplete doesn't work with this solution.
+Just be aware, that the intellisense autocomplete doesn't work with this solution.
+
+Insert stylePreprocessorOptions to your angular.json under options for your build:
+```
+"options": {
+            "outputPath": "dist/profile-image-creator",
+            "index": "src/index.html",
+            "main": "src/main.ts",
+            "polyfills": "src/polyfills.ts",
+            "tsConfig": "tsconfig.app.json",
+            "aot": true,
+            "assets": ["src/favicon.ico", "src/assets"],
+            "styles": ["src/styles/main.scss"],
+            "stylePreprocessorOptions": {
+              "includePaths": ["src/styles"]
+            },
+            "scripts": []
+          },
+```
+and then reference your styles/abstracts/_variables.scss like this `@import 'abstracts/variables';`
 
 ## Scaffolding lazy loaded modules
 Scaffold new lazy loaded module with `ng g m features/my-feature --routing --route my-feature --module app.module -d`. If you want to follow the pages structure or add components to this feature, delete the component html,scss,ts parts from the module, routing folder and run `ng g c features/my-feature/dashboard --module my-feature.module -d`.
