@@ -4,6 +4,7 @@
 * [Reset and normalize](#reset-and-normalize)
 * [SCSS Architecture](#scss-architecture)
 * [Media queries](#media-queries)
+* [Control scroll in elements](#control-scroll-in-elements)
 
 ## CSS GRID
 **Guides**
@@ -37,3 +38,21 @@ Easy reset using [reset-css](https://www.npmjs.com/package/reset-css). Install `
 ## Media queries
 **Guides**
 * [Writing media-queries with sass mixins](https://itnext.io/writing-media-queries-with-sass-mixins-3ea591ea3ea4)
+
+## Control scroll in elements
+Set overflow: hidden on body, to stop scroll set on body.
+```css
+body {
+  overflow: hidden;
+}
+```
+Add `overflow: auto` on parent element of the element that should have scroll. If using angular components, use :host to set overflow on the host div:
+```scss
+:host {
+  overflow: auto;
+}
+
+.container {
+  height: 5000px;
+}
+```
