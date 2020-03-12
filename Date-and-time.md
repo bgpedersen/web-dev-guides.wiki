@@ -1,5 +1,5 @@
 ## Contents
-* [Moments alternatives](moment-alternatives)
+* [Moment alternatives](moment-alternatives)
 
 ## Moment alternatives
 * Native js
