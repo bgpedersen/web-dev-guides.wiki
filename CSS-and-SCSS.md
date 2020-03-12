@@ -12,6 +12,7 @@
 **Guides**
 * [Grid Malven - CSS Grid visual web guide](http://grid.malven.co/)
 * [Preventing a grid blowout](https://css-tricks.com/preventing-a-grid-blowout/)
+* [Look Ma, No Media Queries! Responsive Layouts Using CSS Grid](https://css-tricks.com/look-ma-no-media-queries-responsive-layouts-using-css-grid)
 
 ### Prevent content overflow grid container
 Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. Example:
