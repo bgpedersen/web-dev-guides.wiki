@@ -29,9 +29,19 @@
 *   vscode-yaml v0.6.1
 
 ### Prettier
-Use prettier to follow a set of styling rules. VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here. For example if you need single quotes to work properbly, use here
+Use prettier to follow a set of styling rules for auto-formatting. VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here
 ```json
 {
+  "printWidth": 120,
   "singleQuote": true
 }
+```
+
+If your using TSLint and Prettier, then use [tslint-config-prettier](https://github.com/prettier/tslint-config-prettier) to make TSLint only do TS errors/warnings and Prettier only do the formatting corrections. This way TSLint don't conflict with prettier formatting. 
+Install `npm install --save-dev tslint-config-prettier` and make your tslint.json:
+```json
+{
+  "extends": ["tslint:latest", "tslint-config-prettier"]
+}
+
 ```
