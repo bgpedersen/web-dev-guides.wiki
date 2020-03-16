@@ -1,5 +1,5 @@
 ## Contents
-
+* [Retry promise function with times and delay](#retry-promise-function-with-times-and-delay)
 ## Promises
 ### Retry promise function with times and delay
 ```javascript
