@@ -29,7 +29,7 @@
 *   vscode-yaml v0.6.1
 
 ### Prettier
-Use prettier to follow a set of styling rules for auto-formatting. VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here
+Use prettier to follow a set of styling rules for auto-formatting ([article: Code style matters](https://christianlydemann.com/style-angular-apps-using-prettier-and-tslint/)). VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here
 ```json
 {
   "printWidth": 120,
