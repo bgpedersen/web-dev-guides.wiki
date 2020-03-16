@@ -1,6 +1,7 @@
 [Home](https://github.com/bgpedersen/web-dev-guides/wiki)
 
 Languages
+* [JavaScript](https://github.com/bgpedersen/web-dev-guides/wiki/JavaScript)
 * [Typescript](https://github.com/bgpedersen/web-dev-guides/wiki/Typescript)
 * [CSS and SCSS](https://github.com/bgpedersen/web-dev-guides/wiki/CSS-and-SCSS)
 * [HTML](https://github.com/bgpedersen/web-dev-guides/wiki/HTML)
