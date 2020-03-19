@@ -6,6 +6,8 @@
    * [Transloco](#transloco)
    * [ngx-translate](#ngx-translate)
 * [Testing](#testing)
+   * [References](#references)
+   * [Disable, focus, pending](#disable-focus-pending)
 * [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
 * [Angular Material](#angular-material)
    * [Material icons](#material-icons)
