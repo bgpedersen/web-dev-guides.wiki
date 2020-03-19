@@ -139,22 +139,17 @@ this.translateService
 ```
 
 ## Testing
-
-_With fast headless browser for CI/DI (to test in same environment as users, instead of direct nodeJS)_
-
-**Official, also includes CircleCI setup**
-
+### References
 * [Official Angular Testing](https://angular.io/guide/testing)
-
-**Angular testing examples**
 * [Angular testing with examples](https://medium.com/@bencabanes/angular-component-testing-with-examples-7c52b2b7035e)
 * [Angular unit test in CI](https://www.codementor.io/@dzhuneyt/how-to-run-angular-unit-tests-in-ci-10304lgzis)
 * [Angular testing tips and tricks](https://itnext.io/angular-testing-tips-and-tricks-6c1e21a7cf65)
-
-
-**(PS don't use the PhantomJS part, it's deprecated)**
-
 * [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
+
+### Disable, focus, pending
+* Focus: To only run/focus on, a particular test, add `f` in front, as in `fdescribe` and `fit`.
+* Disable: To disable a test, add `x` in front, as in `xdescribe` and `xit`.
+* Pending: To disable and pending a test, add function call inside: `pending('with your pending message)`
 
 ## Analyze your bundle with webpack analyzer 
 * Install analyzer `npm install webpack-bundle-analyzer --save-dev`
