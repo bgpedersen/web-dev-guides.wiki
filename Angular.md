@@ -145,6 +145,7 @@ this.translateService
 * [Angular unit test in CI](https://www.codementor.io/@dzhuneyt/how-to-run-angular-unit-tests-in-ci-10304lgzis)
 * [Angular testing tips and tricks](https://itnext.io/angular-testing-tips-and-tricks-6c1e21a7cf65)
 * [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
+* [Jasmine docs](https://jasmine.github.io/tutorials/your_first_suite)
 
 ### Disable, focus, pending
 * Focus: To only run/focus on, a particular test, add `f` in front, as in `fdescribe` and `fit`.
