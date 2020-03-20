@@ -6,6 +6,7 @@
 * [ECMAScript compatibility table](http://kangax.github.io/compat-table/es6/)
 * [JSONPlaceholder - Fake Online REST API for Testing and Prototyping](https://jsonplaceholder.typicode.com/)
 * [CDNjs](https://cdnjs.com/libraries)
+* [The Modern JavaScript Tutorial](https://javascript.info/)
 
 ## Promises
 ### Retry promise function with times and delay
