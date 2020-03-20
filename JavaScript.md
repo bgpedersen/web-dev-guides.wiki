@@ -1,5 +1,12 @@
 ## Contents
 * [Retry promise function with times and delay](#retry-promise-function-with-times-and-delay)
+
+## Web Guides
+* [The definitive source of the best JavaScript libraries, frameworks, and plugins.](https://www.javascripting.com/)
+* [ECMAScript compatibility table](http://kangax.github.io/compat-table/es6/)
+* [JSONPlaceholder - Fake Online REST API for Testing and Prototyping](https://jsonplaceholder.typicode.com/)
+* [CDNjs](https://cdnjs.com/libraries)
+
 ## Promises
 ### Retry promise function with times and delay
 ```javascript
