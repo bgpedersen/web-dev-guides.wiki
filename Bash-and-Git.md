@@ -4,6 +4,7 @@
 
 **Web guides**
 * [Rename folders and files to Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)
+* [Beginner's Guide to Interactive Rebasing](https://dev.to/blakedeboer/beginners-guide-to-interactive-rebasing-1ob)
 
 ### Check code for debugger word
 Bash script for checking if 'debugger;' line forgot in code, before commit.
