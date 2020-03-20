@@ -7,6 +7,7 @@
 * [JSONPlaceholder - Fake Online REST API for Testing and Prototyping](https://jsonplaceholder.typicode.com/)
 * [CDNjs](https://cdnjs.com/libraries)
 * [The Modern JavaScript Tutorial](https://javascript.info/)
+* [Developer Roadmaps](https://roadmap.sh/roadmaps)
 
 ## Promises
 ### Retry promise function with times and delay
