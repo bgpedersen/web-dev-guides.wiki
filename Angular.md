@@ -87,6 +87,7 @@ and then reference your styles/abstracts/_variables.scss like this `@import 'abs
 Scaffold new lazy loaded module with `ng g m features/my-feature --routing --route my-feature --module app.module -d`. If you want to follow the pages structure or add components to this feature, delete the component html,scss,ts parts from the module, routing folder and run `ng g c features/my-feature/dashboard --module my-feature.module -d`.
 
 ## i18n (internationalization)
+**Translation of files and easy shared access, I have good experience using the web solution** [webtranslateit](https://webtranslateit.com/en)
 ### Transloco
 * [transloco](https://netbasal.gitbook.io/transloco/)
 * [comparison-to-other-libraries](https://netbasal.gitbook.io/transloco/comparison-to-other-libraries)
