@@ -1,6 +1,9 @@
 ## Contents
 * [Moment alternatives](moment-alternatives)
 
+## Web Guides
+* [RRule generator](https://www.textmagic.com/free-tools/rrule-generator)
+
 ## Moment alternatives
 * Native js
 * Luxon
