@@ -5,7 +5,7 @@
 * [i18n Internationalization](#i18n-internationalization)
    * [Transloco](#transloco)
    * [ngx-translate](#ngx-translate)
-* [Testing](#testing)
+* [Testing with Karma and Jasmine](#testing-with-karma-and-jasmine)
    * [References](#references)
    * [Disable, focus, pending](#disable-focus-pending)
 * [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
