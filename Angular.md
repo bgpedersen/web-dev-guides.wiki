@@ -1,27 +1,34 @@
+# Angular
+
 ## Contents
-* [Best practice Angular 9 file architecture that scales well](#best-practice-angular-9-file-architecture-that-scales-well)
-* [SCSS relative import fix to avoid relative hell](#scss-relative-import-fix-to-avoid-relative-hell)
-* [Scaffolding lazy loaded modules](#scaffolding-lazy-loaded-modules)
-* [i18n Internationalization](#i18n-internationalization)
-   * [Transloco](#transloco)
-   * [ngx-translate](#ngx-translate)
-* [Testing with Karma and Jasmine](#testing-with-karma-and-jasmine)
-   * [References](#references)
-   * [Disable, focus, pending](#disable-focus-pending)
-* [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
-* [Angular Material](#angular-material)
-   * [Material icons](#material-icons)
-   * [Custom theme](#custom-theme)
-* [Template driven subscription using the async pipe](#template-driven-subscription-using-the-async-pipe)
 
-**Web guides**
-* [Upgrade Angular guide](https://update.angular.io/)
-* [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
-* [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
-* [Personalize your angular build with webpack](https://dzone.com/articles/personalize-your-angular-build-with-webpack)
-* [How to share styles between Angular Components](https://dev.to/michaeljota/how-to-share-styles-between-angular-components-nhm)
+- [Best practice Angular 9 file architecture that scales well](#best-practice-angular-9-file-architecture-that-scales-well)
+- [SCSS relative import fix to avoid relative hell](#scss-relative-import-fix-to-avoid-relative-hell)
+- [Scaffolding lazy loaded modules](#scaffolding-lazy-loaded-modules)
+- [i18n Internationalization](#i18n-internationalization)
+  - [Transloco](#transloco)
+  - [ngx-translate](#ngx-translate)
+- [Testing with Karma and Jasmine](#testing-with-karma-and-jasmine)
+  - [References](#references)
+  - [Disable, focus, pending](#disable-focus-pending)
+- [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
+- [Angular Material](#angular-material)
+  - [Material icons](#material-icons)
+  - [Custom theme](#custom-theme)
+- [Template driven subscription using the async pipe](#template-driven-subscription-using-the-async-pipe)
 
-## Best practice Angular 9 file architecture that scales well
+## Web guides
+
+- [Upgrade Angular guide](https://update.angular.io/)
+- [How to share styles between Angular Components](https://dev.to/michaeljota/how-to-share-styles-between-angular-components-nhm)
+
+## Architecture
+
+### Architecture: References
+
+- [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
+
+### Architecture: Best practice Angular 9 file architecture that scales well
 
 - app
   - core
@@ -47,13 +54,13 @@
     - validators
     - shared.modules.ts [import and export CommonModule, FormsModule, MatModules etc., import shared module in feature modules]
   - app-routing.module.ts
-  - app.component.html (should only contain <router-outlet></router-outlet>)
+  - app.component.html (should only contain `<router-outlet></router-outlet>`)
   - app.module.ts
 - styles
-  - abstracts (_mixins.scss, _variables.scss, _functions.scss ..)
-  - base (_reset.scss, _fonts.scss ..)
+  - abstracts (\_mixins.scss, \_variables.scss, \_functions.scss ..)
+  - base (\_reset.scss, \_fonts.scss ..)
   - themes (theme.scss, imports angular material theme, files from my-theme folder, and sets up custom material theme)
-    - my-theme (_palette.scss, _my-theme.scss, _typography.scss)
+    - my-theme (\_palette.scss, \_my-theme.scss, \_typography.scss)
   - main.scss (only import the partials in this file, nothing else)
 - assets
   - fonts
@@ -61,11 +68,13 @@
   - icon
   - images
 
-## SCSS relative import fix to avoid relative hell
+### Architecture: SCSS relative import fix to avoid relative hell
+
 Just be aware, that the intellisense autocomplete doesn't work with this solution.
 
 Insert stylePreprocessorOptions to your angular.json under options for your build:
-```
+
+```json
 "options": {
             "outputPath": "dist/profile-image-creator",
             "index": "src/index.html",
@@ -81,18 +90,24 @@ Insert stylePreprocessorOptions to your angular.json under options for your buil
             "scripts": []
           },
 ```
-and then reference your styles/abstracts/_variables.scss like this `@import 'abstracts/variables';`
 
-## Scaffolding lazy loaded modules
+and then reference your styles/abstracts/\_variables.scss like this `@import 'abstracts/variables';`
+
+### Architecture: Scaffolding lazy loaded modules
+
 Scaffold new lazy loaded module with `ng g m features/my-feature --routing --route my-feature --module app.module -d`. If you want to follow the pages structure or add components to this feature, delete the component html,scss,ts parts from the module, routing folder and run `ng g c features/my-feature/dashboard --module my-feature.module -d`.
 
-## i18n (internationalization)
-**Translation of files and easy shared access, I have good experience using the web solution** [webtranslateit](https://webtranslateit.com/en)
-### Transloco
-* [transloco](https://netbasal.gitbook.io/transloco/)
-* [comparison-to-other-libraries](https://netbasal.gitbook.io/transloco/comparison-to-other-libraries)
+## i18n
 
-### ngx-translate
+**Translation of files and easy shared access, I have good experience using the web solution** [webtranslateit](https://webtranslateit.com/en)
+
+### i18n: Transloco
+
+- [transloco](https://netbasal.gitbook.io/transloco/)
+- [comparison-to-other-libraries](https://netbasal.gitbook.io/transloco/comparison-to-other-libraries)
+
+### i18n: ngx-translate
+
 **ngx-translate is not actively maintained anymore, so alternative is transloco or angular i18n. Key differences are that Transloco runs at runtime while Angular i18n compiles a project per language - [ngx-translate issue thread](https://github.com/ngx-translate/core/issues/783)**
 
 - [Github library](https://github.com/ngx-translate/core)
@@ -100,6 +115,7 @@ Scaffold new lazy loaded module with `ng g m features/my-feature --routing --rou
 - [Tutorial 2](https://ionicframework.com/docs/v3/developer-resources/ng2-translate/)
 
 JSON translation file example da.json:
+
 ```json
 {
   "login": {
@@ -109,6 +125,7 @@ JSON translation file example da.json:
 ```
 
 HTML examples
+
 ```html
 <!-- As content key -->
 <ANY translate>
@@ -121,16 +138,14 @@ HTML examples
 </ANY>
 
 <!-- If translation contains html markup -->
-<ANY [innerHTML]="'login.email' | translate">
-</ANY>
+<ANY [innerHTML]="'login.email' | translate"> </ANY>
 
 <!-- As an attributes -->
-<ANY
-  [attr.placeholder]="'login.email' | translate"
-></ANY>
+<ANY [attr.placeholder]="'login.email' | translate"></ANY>
 ```
 
 TS example using the observable
+
 ```typescript
 this.translateService
   .get(['global.chooseResident', 'global.cancel'])
@@ -142,50 +157,70 @@ this.translateService
 ```
 
 ## Testing (with Karma and Jasmine)
-### References
-* [Official Angular Testing](https://angular.io/guide/testing)
-* [Angular unit testing 101 (with examples)](https://dev.to/mustapha/angular-unit-testing-101-with-examples-6mc)
-* [Angular testing with examples](https://medium.com/@bencabanes/angular-component-testing-with-examples-7c52b2b7035e)
-* [Angular unit test in CI](https://www.codementor.io/@dzhuneyt/how-to-run-angular-unit-tests-in-ci-10304lgzis)
-* [Angular testing tips and tricks](https://itnext.io/angular-testing-tips-and-tricks-6c1e21a7cf65)
-* [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
-* [Jasmine docs](https://jasmine.github.io/api/edge/global)
 
-### Disable, focus, pending
-* Focus: To only run/focus on, a particular test, add `f` in front, as in `fdescribe` and `fit`.
-* Disable: To disable a test, add `x` in front, as in `xdescribe` and `xit`.
-* Pending: To disable and pending a test, add function call inside: `pending('with your pending message)`
+### Testing: References
 
-## Analyze your bundle with webpack analyzer 
-* Install analyzer `npm install webpack-bundle-analyzer --save-dev`
-* modify your package.json scripts section with `"analyze": "ng build --prod --stats-json && webpack-bundle-analyzer dist/profile-image-creator/stats-es2015.json"`
-* npm run analyze
+- [Official Angular Testing](https://angular.io/guide/testing)
+- [Angular unit testing 101 (with examples)](https://dev.to/mustapha/angular-unit-testing-101-with-examples-6mc)
+- [Angular testing with examples](https://medium.com/@bencabanes/angular-component-testing-with-examples-7c52b2b7035e)
+- [Angular unit test in CI](https://www.codementor.io/@dzhuneyt/how-to-run-angular-unit-tests-in-ci-10304lgzis)
+- [Angular testing tips and tricks](https://itnext.io/angular-testing-tips-and-tricks-6c1e21a7cf65)
+- [Angular Testing CI](https://blog.angulartraining.com/how-to-running-angular-tests-on-continuous-integration-servers-ad492219c08c)
+- [Jasmine docs](https://jasmine.github.io/api/edge/global)
 
-Replace `/profile-image-creator/` with your project name. 
+### Testing: Disable, focus, pending
 
-**Reading the bundle output**
+- Focus: To only run/focus on, a particular test, add `f` in front, as in `fdescribe` and `fit`.
+- Disable: To disable a test, add `x` in front, as in `xdescribe` and `xit`.
+- Pending: To disable and pending a test, add function call inside: `pending('with your pending message)`
 
-* stat
+## Webpack
+
+### Webpack: References
+
+- [Webpack bundle analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)
+- [Personalize your angular build with webpack](https://dzone.com/articles/personalize-your-angular-build-with-webpack)
+
+### Webpack: Analyze your bundle with webpack analyzer
+
+- Install analyzer `npm install webpack-bundle-analyzer --save-dev`
+- modify your package.json scripts section with `"analyze": "ng build --prod --stats-json && webpack-bundle-analyzer dist/profile-image-creator/stats-es2015.json"`
+- npm run analyze
+
+Replace `/profile-image-creator/` with your project name.
+
+#### Webpack: Reading the bundle output
+
+- stat
 
 This is the "input" size of your files, before any transformations like minification.
 It is called "stat size" because it's obtained from Webpack's stats object.
 
-* parsed
+- parsed
 
 This is the "output" size of your files. If you're using a Webpack plugin such as Uglify, then this value will reflect the minified size of your code.
 
-* gzip
+- gzip
 
 This is the size of running the parsed bundles/modules through gzip compression.
 
-**References**
-* [Webpack bundle analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)
-
 ## Angular Material
-### Material icons
+
+### Angular Material: References
+
+- [Angular Material Icons](https://material.angular.io/components/icon/overview)
+- <https://ajonp.com/courses/angularmaterial/angular-material-theming/>
+- <https://blog.thoughtram.io/angular/2017/05/23/custom-themes-with-angular-material.html>
+- <https://material.angular.io/guide/theming-your-components>
+- <https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1>
+- <https://medium.com/@aleixsuau/how-to-use-angular-material-2-sass-variables-in-your-components-76ce0203f126>
+
+### Angular Material: Material icons
+
 To use Material icons, import (and export) `MatIconModule`
 
 shared.module.ts
+
 ```typescript
 import { CommonModule } from '@angular/common';
 import { NgModule } from '@angular/core';
@@ -201,18 +236,18 @@ import { SharedHeaderComponent } from './components/shared-header/shared-header.
 })
 export class SharedModule {}
 ```
+
 Insert in HTML `<mat-icon>cloud_download</mat-icon>` with the name picked from [Material Icons](https://material.io/resources/icons)
 
-References
-* [Angular Material Icons](https://material.angular.io/components/icon/overview)
+### Angular Material: Custom theme
 
-### Custom theme
 Choose from existing material's palettes [material color selector](https://material.io/resources/color/) or use [material color tool](https://material.io/inline-tools/color/) or easier using auto script page generator [mcg.mbitson palette generator](http://mcg.mbitson.com/)
 
 When you have your palette, insert the load only once needed logic to main.scss, and the variables seperated, so they can be imported elsewhere (remove the custom typography part out, if you want):
 
 main.scss:
-```
+
+```scss
 @import '~@angular/material/theming';
 @import 'abstracts/variables';
 
@@ -223,8 +258,10 @@ $custom-typography: mat-typography-config(
 @include mat-core($custom-typography);
 @include angular-material-theme($theme);
 ```
-_variables.scss:
-```
+
+\_variables.scss:
+
+```scss
 @import '~@angular/material/theming';
 
 $md-custom-primary: (
@@ -284,31 +321,32 @@ $color-black: #000;
 ```
 
 Using the palette and your own variables like so
-```
+
+```scss
 footer {
   background-color: mat-color($primary, 500);
   color: $color-white;
 }
-
 ```
-**References**
-* https://ajonp.com/courses/angularmaterial/angular-material-theming/
-* https://blog.thoughtram.io/angular/2017/05/23/custom-themes-with-angular-material.html
-* https://material.angular.io/guide/theming-your-components
-* https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
-* https://medium.com/@aleixsuau/how-to-use-angular-material-2-sass-variables-in-your-components-76ce0203f126
 
-## Template driven subscription using the async pipe
+## RxJS
+
+## RxJS: References
+
+- [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
+
+### RxJS: Template driven subscription using the async pipe
+
 Template driving and thus removing the subscribe handling.
-```typescript
-export class UserComponent implements OnInit  {
 
-  users$: Observable<User[]>
+```typescript
+export class UserComponent implements OnInit {
+  users$: Observable<User[]>;
 
   constructor(private userService: UserService) {}
 
   ngOnInit(): void {
-    this.users$ = this.userService.getAll()
+    this.users$ = this.userService.getAll();
   }
 }
 ```
