@@ -3,47 +3,22 @@
 ## Contents
 
 - [CSS and SCSS](#css-and-scss)
-	- [Contents](#contents)
-	- [Web guides](#web-guides)
-	- [CSS GRID](#css-grid)
-		- [CSS GRID: References](#css-grid-references)
-		- [CSS GRID: Prevent content overflow grid container](#css-grid-prevent-content-overflow-grid-container)
-	- [Reset and normalize](#reset-and-normalize)
-	- [Control scroll in elements](#control-scroll-in-elements)
+  - [Contents](#contents)
+  - [Architecture](#architecture)
+    - [Architecture: Reset and normalize](#architecture-reset-and-normalize)
+    - [Architecture: Structuring your sass projects](#architecture-structuring-your-sass-projects)
+  - [Responsive](#responsive)
+    - [Responsive: Writing media-queries with sass mixins](#responsive-writing-media-queries-with-sass-mixins)
+  - [CSS GRID](#css-grid)
+    - [CSS GRID: Preventing a grid blowout](#css-grid-preventing-a-grid-blowout)
+    - [CSS GRID: Responsive Layouts Using CSS Grid](#css-grid-responsive-layouts-using-css-grid)
+    - [CSS GRID: Prevent content overflow grid container](#css-grid-prevent-content-overflow-grid-container)
+  - [Tips and tricks](#tips-and-tricks)
+    - [Tips and tricks: Control scroll in elements](#tips-and-tricks-control-scroll-in-elements)
 
-## Web guides
+## Architecture
 
-- [Structuring your sass projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
-- [Writing media-queries with sass mixins](https://itnext.io/writing-media-queries-with-sass-mixins-3ea591ea3ea4)
-
-## CSS GRID
-
-### CSS GRID: References
-
-- [Grid Malven - CSS Grid visual web guide](http://grid.malven.co/)
-- [Preventing a grid blowout](https://css-tricks.com/preventing-a-grid-blowout/)
-- [Look Ma, No Media Queries! Responsive Layouts Using CSS Grid](https://css-tricks.com/look-ma-no-media-queries-responsive-layouts-using-css-grid)
-
-### CSS GRID: Prevent content overflow grid container
-
-Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. Example:
-
-```css
-#imgEditContainer {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  column-gap: 5px;
-  justify-items: center;
-}
-
-.img {
-  max-width: 100%;
-  max-height: 100%;
-  overflow: hidden;
-}
-```
-
-## Reset and normalize
+### Architecture: Reset and normalize
 
 Easy reset using [reset-css](https://www.npmjs.com/package/reset-css). Install `npm install reset-css --save`and import `@import '~reset-css';`
 or create your own reset.css with
@@ -100,7 +75,50 @@ table {
 
 ```
 
-## Control scroll in elements
+### Architecture: Structuring your sass projects
+
+- [Structuring your sass projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
+
+## Responsive
+
+### Responsive: Writing media-queries with sass mixins
+
+- [Writing media-queries with sass mixins](https://itnext.io/writing-media-queries-with-sass-mixins-3ea591ea3ea4)
+
+## CSS GRID
+
+- [Grid Malven - CSS Grid visual web guide](http://grid.malven.co/)
+
+### CSS GRID: Preventing a grid blowout
+
+- [Preventing a grid blowout](https://css-tricks.com/preventing-a-grid-blowout/)
+
+### CSS GRID: Responsive Layouts Using CSS Grid
+
+- [Look Ma, No Media Queries! Responsive Layouts Using CSS Grid](https://css-tricks.com/look-ma-no-media-queries-responsive-layouts-using-css-grid)
+
+### CSS GRID: Prevent content overflow grid container
+
+Fix by using `max-width: 100%;` and `overflow: hidden;` on your child elements. Example:
+
+```css
+#imgEditContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 5px;
+  justify-items: center;
+}
+
+.img {
+  max-width: 100%;
+  max-height: 100%;
+  overflow: hidden;
+}
+```
+
+## Tips and tricks
+
+### Tips and tricks: Control scroll in elements
 
 Set overflow: hidden on body, to stop scroll set on body.
 

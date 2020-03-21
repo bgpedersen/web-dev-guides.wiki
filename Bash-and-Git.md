@@ -4,16 +4,58 @@
 
 - [Bash and Git](#bash-and-git)
   - [Contents](#contents)
-  - [Web guides](#web-guides)
-  - [Check code for debugger word](#check-code-for-debugger-word)
-  - [Auto clean deleted branches](#auto-clean-deleted-branches)
+  - [Git](#git)
+    - [Git: Rebase](#git-rebase)
+  - [GitHub](#github)
+    - [GitHub: References](#github-references)
+    - [GitHub: Mirror GitHub repository](#github-mirror-github-repository)
+  - [Bash scripts](#bash-scripts)
+    - [Bash scripts: Check code for debugger word](#bash-scripts-check-code-for-debugger-word)
+    - [Bash scripts: Auto clean deleted branches](#bash-scripts-auto-clean-deleted-branches)
+    - [Bash scripts: Rename folders and files to Kebabcase](#bash-scripts-rename-folders-and-files-to-kebabcase)
 
-## Web guides
+## Git
 
-- [Rename folders and files to Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)
+### Git: Rebase
+
 - [Beginner's Guide to Interactive Rebasing](https://dev.to/blakedeboer/beginners-guide-to-interactive-rebasing-1ob)
 
-## Check code for debugger word
+## GitHub
+
+### GitHub: References
+
+- [Windows: Setup SSH with Github](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
+- [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Basic formatting syntax markdown](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
+
+### GitHub: Mirror GitHub repository
+
+- [Mirror GitHub Repo](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository#mirroring-a-repository-in-another-location)
+
+1. Open Git Bash Terminal
+2. Create a bare mirrored clone of the original repository you want to mirror
+
+```bash
+git clone --mirror https://github.com/exampleuser/repository-to-mirror.git
+```
+
+3. Create new empty repository on GitHub, and set the push location to your mirror location
+
+```bash
+cd repository-to-mirror.git
+git remote set-url --push origin https://github.com/exampleuser/mirrored
+```
+
+4. When you need to update the mirror, run following commands
+
+```bash
+git fetch -p origin
+git push --mirror
+```
+
+## Bash scripts
+
+### Bash scripts: Check code for debugger word
 
 Bash script for checking if 'debugger;' line forgot in code, before commit.
 
@@ -39,7 +81,7 @@ and use for example Husky to run pre-commit in package.json
   }
 ```
 
-## Auto clean deleted branches
+### Bash scripts: Auto clean deleted branches
 
 Bash script for using together with Git to clean already merged branches.
 
@@ -68,3 +110,7 @@ fi
 ```
 
 save pressing `ctrl + D`
+
+### Bash scripts: Rename folders and files to Kebabcase
+
+- [Rename folders and files to Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)

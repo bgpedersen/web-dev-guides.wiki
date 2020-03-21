@@ -5,10 +5,10 @@
 - [AngularJS](#angularjs)
   - [Contents](#contents)
   - [UI Router](#ui-router)
-    - [UI Router: References](#ui-router-references)
+    - [UI Router: Migrate guide UI Router from 0.x to 1.x](#ui-router-migrate-guide-ui-router-from-0x-to-1x)
     - [UI Router: Example](#ui-router-example)
   - [i18n](#i18n)
-    - [i18n: References](#i18n-references)
+    - [i18n: Web interface for comparing and translating 2 json files](#i18n-web-interface-for-comparing-and-translating-2-json-files)
     - [i18n: Angular-Translate](#i18n-angular-translate)
       - [i18n: Angular-Translate HTML examples](#i18n-angular-translate-html-examples)
       - [i18n: Angular-Translate JS examples](#i18n-angular-translate-js-examples)
@@ -21,10 +21,11 @@
 
 ## UI Router
 
-### UI Router: References
+- [UI Router Wiki](https://github.com/angular-ui/ui-router/wiki)
+
+### UI Router: Migrate guide UI Router from 0.x to 1.x
 
 - [Migrate guide UI Router from 0.x to 1.x](https://ui-router.github.io/guide/ng1/migrate-to-1_0#state-change-events)
-- [UI Router Wiki](https://github.com/angular-ui/ui-router/wiki)
 
 ### UI Router: Example
 
@@ -39,12 +40,13 @@ $transitions.onBefore({}, function(transition) {
 
 ## i18n
 
-### i18n: References
+### i18n: Web interface for comparing and translating 2 json files
 
-- [Angular Translate](https://angular-translate.github.io/docs/#/guide)
 - [Web interface for comparing and translating 2 json files](http://mrhieu.github.io/ngTranslateEditor/#/)
 
 ### i18n: Angular-Translate
+
+- [Angular Translate](https://angular-translate.github.io/docs/#/guide)
 
 #### i18n: Angular-Translate HTML examples
 

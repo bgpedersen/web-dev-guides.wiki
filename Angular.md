@@ -4,9 +4,10 @@
 
 - [Angular](#angular)
   - [Contents](#contents)
-  - [Web guides](#web-guides)
   - [Architecture](#architecture)
-    - [Architecture: References](#architecture-references)
+    - [Architecture: Upgrading Angular](#architecture-upgrading-angular)
+    - [Architecture: How to share styles between Angular Components](#architecture-how-to-share-styles-between-angular-components)
+    - [Architecture: Refactoring angular apps to reactive architecture](#architecture-refactoring-angular-apps-to-reactive-architecture)
     - [Architecture: Best practice Angular 9 file architecture that scales well](#architecture-best-practice-angular-9-file-architecture-that-scales-well)
     - [Architecture: SCSS relative import fix to avoid relative hell](#architecture-scss-relative-import-fix-to-avoid-relative-hell)
     - [Architecture: Scaffolding lazy loaded modules](#architecture-scaffolding-lazy-loaded-modules)
@@ -25,17 +26,20 @@
     - [Angular Material: Material icons](#angular-material-material-icons)
     - [Angular Material: Custom theme](#angular-material-custom-theme)
   - [RxJS](#rxjs)
-    - [RxJS: References](#rxjs-references)
+    - [RxJS: 6 ways to unsubscribe from observables in angular](#rxjs-6-ways-to-unsubscribe-from-observables-in-angular)
     - [RxJS: Template driven subscription using the async pipe](#rxjs-template-driven-subscription-using-the-async-pipe)
-
-## Web guides
-
-- [Upgrade Angular guide](https://update.angular.io/)
-- [How to share styles between Angular Components](https://dev.to/michaeljota/how-to-share-styles-between-angular-components-nhm)
 
 ## Architecture
 
-### Architecture: References
+### Architecture: Upgrading Angular
+
+- [Upgrade Angular guide](https://update.angular.io/)
+
+### Architecture: How to share styles between Angular Components
+
+- [How to share styles between Angular Components](https://dev.to/michaeljota/how-to-share-styles-between-angular-components-nhm)
+
+### Architecture: Refactoring angular apps to reactive architecture
 
 - [Refactoring angular apps to reactive architecture](https://christianlydemann.com/refactoring-angular-apps-to-reactive-architecture/)
 
@@ -342,7 +346,7 @@ footer {
 
 ## RxJS
 
-### RxJS: References
+### RxJS: 6 ways to unsubscribe from observables in angular
 
 - [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
 
