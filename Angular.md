@@ -141,7 +141,7 @@ this.translateService
   });
 ```
 
-## Testing
+## Testing (with Karma and Jasmine)
 ### References
 * [Official Angular Testing](https://angular.io/guide/testing)
 * [Angular unit testing 101 (with examples)](https://dev.to/mustapha/angular-unit-testing-101-with-examples-6mc)
