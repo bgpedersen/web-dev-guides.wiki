@@ -1,12 +1,20 @@
+# Bash and Git
+
 ## Contents
-* [Check code for debugger word](#check-code-for-debugger-word)
-* [Auto clean deleted branches](#auto-clean-deleted-branches)
 
-**Web guides**
-* [Rename folders and files to Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)
-* [Beginner's Guide to Interactive Rebasing](https://dev.to/blakedeboer/beginners-guide-to-interactive-rebasing-1ob)
+- [Bash and Git](#bash-and-git)
+  - [Contents](#contents)
+  - [Web guides](#web-guides)
+  - [Check code for debugger word](#check-code-for-debugger-word)
+  - [Auto clean deleted branches](#auto-clean-deleted-branches)
 
-### Check code for debugger word
+## Web guides
+
+- [Rename folders and files to Kebabcase](https://github.com/kcjmowright/rename-2-kebabcase)
+- [Beginner's Guide to Interactive Rebasing](https://dev.to/blakedeboer/beginners-guide-to-interactive-rebasing-1ob)
+
+## Check code for debugger word
+
 Bash script for checking if 'debugger;' line forgot in code, before commit.
 
 Make file 'check_debugger.sh' (bash script) file in example .ops folder
@@ -19,7 +27,9 @@ if grep -HiREn "debugger" ./app; then
   exit 1
 fi
 ```
+
 and use for example Husky to run pre-commit in package.json
+
 ```javascript
   "husky": {
     "hooks": {
@@ -29,7 +39,8 @@ and use for example Husky to run pre-commit in package.json
   }
 ```
 
-### Auto clean deleted branches
+## Auto clean deleted branches
+
 Bash script for using together with Git to clean already merged branches.
 
 Use CLI/terminal and go into user dir using
@@ -55,4 +66,5 @@ else
     echo "no branches to remove"
 fi
 ```
+
 save pressing `ctrl + D`

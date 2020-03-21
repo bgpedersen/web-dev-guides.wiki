@@ -2,20 +2,31 @@
 
 ## Contents
 
-- [Best practice Angular 9 file architecture that scales well](#best-practice-angular-9-file-architecture-that-scales-well)
-- [SCSS relative import fix to avoid relative hell](#scss-relative-import-fix-to-avoid-relative-hell)
-- [Scaffolding lazy loaded modules](#scaffolding-lazy-loaded-modules)
-- [i18n Internationalization](#i18n-internationalization)
-  - [Transloco](#transloco)
-  - [ngx-translate](#ngx-translate)
-- [Testing with Karma and Jasmine](#testing-with-karma-and-jasmine)
-  - [References](#references)
-  - [Disable, focus, pending](#disable-focus-pending)
-- [Analyze your bundle with webpack analyzer](#analyze-your-bundle-with-webpack-analyzer)
-- [Angular Material](#angular-material)
-  - [Material icons](#material-icons)
-  - [Custom theme](#custom-theme)
-- [Template driven subscription using the async pipe](#template-driven-subscription-using-the-async-pipe)
+- [Angular](#angular)
+  - [Contents](#contents)
+  - [Web guides](#web-guides)
+  - [Architecture](#architecture)
+    - [Architecture: References](#architecture-references)
+    - [Architecture: Best practice Angular 9 file architecture that scales well](#architecture-best-practice-angular-9-file-architecture-that-scales-well)
+    - [Architecture: SCSS relative import fix to avoid relative hell](#architecture-scss-relative-import-fix-to-avoid-relative-hell)
+    - [Architecture: Scaffolding lazy loaded modules](#architecture-scaffolding-lazy-loaded-modules)
+  - [i18n](#i18n)
+    - [i18n: Transloco](#i18n-transloco)
+    - [i18n: ngx-translate](#i18n-ngx-translate)
+  - [Testing (with Karma and Jasmine)](#testing-with-karma-and-jasmine)
+    - [Testing: References](#testing-references)
+    - [Testing: Disable, focus, pending](#testing-disable-focus-pending)
+  - [Webpack](#webpack)
+    - [Webpack: References](#webpack-references)
+    - [Webpack: Analyze your bundle with webpack analyzer](#webpack-analyze-your-bundle-with-webpack-analyzer)
+      - [Webpack: Reading the bundle output](#webpack-reading-the-bundle-output)
+  - [Angular Material](#angular-material)
+    - [Angular Material: References](#angular-material-references)
+    - [Angular Material: Material icons](#angular-material-material-icons)
+    - [Angular Material: Custom theme](#angular-material-custom-theme)
+  - [RxJS](#rxjs)
+    - [RxJS: References](#rxjs-references)
+    - [RxJS: Template driven subscription using the async pipe](#rxjs-template-driven-subscription-using-the-async-pipe)
 
 ## Web guides
 
@@ -331,7 +342,7 @@ footer {
 
 ## RxJS
 
-## RxJS: References
+### RxJS: References
 
 - [6 ways to unsubscribe from observables in angular](https://blog.bitsrc.io/6-ways-to-unsubscribe-from-observables-in-angular-ab912819a78f)
 

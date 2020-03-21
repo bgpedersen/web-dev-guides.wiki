@@ -1,35 +1,57 @@
-## Contents
-* [Extensions](#extensions)
-  * [Extentions I use](#extentions-i-use)
-  * [Prettier](#prettier)
+# Visual Studio Code
 
-**Web guides**
-* [Setup VS Code as GIT editor](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git)
+## Contents
+
+- [Visual Studio Code](#visual-studio-code)
+  - [Contents](#contents)
+  - [Web guides](#web-guides)
+  - [Extensions](#extensions)
+    - [Extensions: Extentions I use](#extensions-extentions-i-use)
+    - [Extensions: Markdown All in One](#extensions-markdown-all-in-one)
+    - [Extensions: Markdown](#extensions-markdown)
+    - [Extensions: Prettier](#extensions-prettier)
+
+## Web guides
+
+- [Setup VS Code as GIT editor](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git)
 
 ## Extensions
 
-### Extentions I use
-*   Angular-BeastCode v8.1.2
-*   bracket-pair-colorizer-2 v0.0.29
-*   code-settings-sync v3.4.3
-*   debugger-for-chrome v4.12.6
-*   gitignore v0.6.0
-*   gitlens v10.2.0
-*   Lodash v1.0.0
-*   ng-template v0.900.11
-*   npm-intellisense v1.3.0
-*   prettier-vscode v3.20.0
-*   project-manager v10.10.0
-*   typescript-hero v3.0.0
-*   vscode-html-css v0.2.3
-*   vscode-icons v9.7.0
-*   vscode-npm-script v0.3.11
-*   vscode-sort-json v1.18.0
-*   vscode-typescript-tslint-plugin v1.2.3
-*   vscode-yaml v0.6.1
+### Extensions: Extentions I use
 
-### Prettier
+- angular-essentials v9.0.1
+- Angular2 v9.1.2
+- bracket-pair-colorizer-2 v0.0.29
+- code-settings-sync v3.4.3
+- debugger-for-chrome v4.12.6
+- gitignore v0.6.0
+- gitlens v10.2.1
+- json-to-ts v1.7.4
+- markdown-all-in-one v2.7.0
+- ng-template v0.900.18
+- npm-intellisense v1.3.0
+- prettier-vscode v3.20.0
+- project-manager v10.11.0
+- typescript-hero v3.0.0
+- vscode-icons v10.0.0
+- vscode-markdownlint v0.34.0
+- vscode-npm-script v0.3.11
+- vscode-sort-json v1.18.0
+- vscode-typescript-tslint-plugin v1.2.3
+- vscode-yaml v0.7.2
+
+### Extensions: Markdown All in One
+
+This extension is highly recommended for markup, since it auto updates table of contents, make editing easier and have shortcuts: [vs code markdown all in one](https://github.com/yzhang-gh/vscode-markdown)
+
+### Extensions: Markdown
+
+- Markdown auto linting extention [markdownlint by davidanson](https://github.com/DavidAnson/vscode-markdownlint.git)
+
+### Extensions: Prettier
+
 Use prettier to follow a set of styling rules for auto-formatting ([article: Code style matters](https://christianlydemann.com/style-angular-apps-using-prettier-and-tslint/)). VS Code settings for prettier might sometimes not work, instead make project file in root `.prettierrc` and put options here
+
 ```json
 {
   "printWidth": 120,
@@ -37,8 +59,9 @@ Use prettier to follow a set of styling rules for auto-formatting ([article: Cod
 }
 ```
 
-If your using TSLint and Prettier, then use [tslint-config-prettier](https://github.com/prettier/tslint-config-prettier) to make TSLint only do TS errors/warnings and Prettier only do the formatting corrections. This way TSLint don't conflict with prettier formatting. 
+If your using TSLint and Prettier, then use [tslint-config-prettier](https://github.com/prettier/tslint-config-prettier) to make TSLint only do TS errors/warnings and Prettier only do the formatting corrections. This way TSLint don't conflict with prettier formatting.
 Install `npm install --save-dev tslint-config-prettier` and add "tslint-config-prettier" to extends in tslint.json:
+
 ```json
 {
   "extends": ["tslint:recommended", "tslint-config-prettier"],
@@ -93,5 +116,4 @@ Install `npm install --save-dev tslint-config-prettier` and add "tslint-config-p
   },
   "rulesDirectory": ["codelyzer"]
 }
-
 ```
